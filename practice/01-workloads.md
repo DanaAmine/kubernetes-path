@@ -7,3 +7,11 @@
 k -n dev run nginx --image=nginx:1.27
 ```
 </details>
+
+### Q2. Generate the YAML of a busybox pod running `sleep 3600` into /tmp/bb.yaml without creating it.
+<details><summary>Answer</summary>
+
+```bash
+k run bb --image=busybox:1.36 --dry-run=client -o yaml --command -- sleep 3600 > /tmp/bb.yaml
+```
+</details>
