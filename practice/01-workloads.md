@@ -15,3 +15,11 @@ k -n dev run nginx --image=nginx:1.27
 k run bb --image=busybox:1.36 --dry-run=client -o yaml --command -- sleep 3600 > /tmp/bb.yaml
 ```
 </details>
+
+### Q3. Create pod `web` with labels `app=web,tier=front`.
+<details><summary>Answer</summary>
+
+```bash
+k run web --image=nginx --labels=app=web,tier=front
+```
+</details>
