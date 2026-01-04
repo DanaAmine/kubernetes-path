@@ -23,3 +23,11 @@ k run bb --image=busybox:1.36 --dry-run=client -o yaml --command -- sleep 3600 >
 k run web --image=nginx --labels=app=web,tier=front
 ```
 </details>
+
+### Q4. Create pod `envpod` with env var `MODE=test`.
+<details><summary>Answer</summary>
+
+```bash
+k run envpod --image=nginx --env=MODE=test
+```
+</details>
