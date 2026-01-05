@@ -31,3 +31,11 @@ k run web --image=nginx --labels=app=web,tier=front
 k run envpod --image=nginx --env=MODE=test
 ```
 </details>
+
+### Q5. Create pod `port` declaring container port 8080.
+<details><summary>Answer</summary>
+
+```bash
+k run port --image=nginx --port=8080
+```
+</details>
