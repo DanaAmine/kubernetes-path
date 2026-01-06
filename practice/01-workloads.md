@@ -39,3 +39,11 @@ k run envpod --image=nginx --env=MODE=test
 k run port --image=nginx --port=8080
 ```
 </details>
+
+### Q6. Run a one-off busybox pod that prints `hello` and is removed after it exits.
+<details><summary>Answer</summary>
+
+```bash
+k run hi --image=busybox:1.36 --rm -it --restart=Never -- echo hello
+```
+</details>
