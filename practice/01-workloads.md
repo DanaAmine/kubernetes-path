@@ -47,3 +47,11 @@ k run port --image=nginx --port=8080
 k run hi --image=busybox:1.36 --rm -it --restart=Never -- echo hello
 ```
 </details>
+
+### Q7. Get the IP of pod `web`.
+<details><summary>Answer</summary>
+
+```bash
+k get po web -o jsonpath='{.status.podIP}'
+```
+</details>
