@@ -55,3 +55,11 @@ k run hi --image=busybox:1.36 --rm -it --restart=Never -- echo hello
 k get po web -o jsonpath='{.status.podIP}'
 ```
 </details>
+
+### Q8. List all pods in all namespaces with the node they run on.
+<details><summary>Answer</summary>
+
+```bash
+k get po -A -o wide
+```
+</details>
