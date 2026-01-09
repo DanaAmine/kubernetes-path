@@ -63,3 +63,11 @@ k get po web -o jsonpath='{.status.podIP}'
 k get po -A -o wide
 ```
 </details>
+
+### Q9. List pods with label `tier=front`.
+<details><summary>Answer</summary>
+
+```bash
+k get po -l tier=front
+```
+</details>
