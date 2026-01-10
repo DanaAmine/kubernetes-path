@@ -71,3 +71,11 @@ k get po -A -o wide
 k get po -l tier=front
 ```
 </details>
+
+### Q10. Show the labels of all pods.
+<details><summary>Answer</summary>
+
+```bash
+k get po --show-labels
+```
+</details>
