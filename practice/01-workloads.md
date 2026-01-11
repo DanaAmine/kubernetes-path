@@ -79,3 +79,11 @@ k get po -l tier=front
 k get po --show-labels
 ```
 </details>
+
+### Q11. Add label `env=prod` to pod `web`.
+<details><summary>Answer</summary>
+
+```bash
+k label po web env=prod
+```
+</details>
