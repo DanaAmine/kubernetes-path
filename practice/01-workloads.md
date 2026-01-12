@@ -87,3 +87,11 @@ k get po --show-labels
 k label po web env=prod
 ```
 </details>
+
+### Q12. Change label `env` on pod `web` to `staging`.
+<details><summary>Answer</summary>
+
+```bash
+k label po web env=staging --overwrite
+```
+</details>
