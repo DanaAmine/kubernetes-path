@@ -95,3 +95,11 @@ k label po web env=prod
 k label po web env=staging --overwrite
 ```
 </details>
+
+### Q13. Remove label `env` from pod `web`.
+<details><summary>Answer</summary>
+
+```bash
+k label po web env-
+```
+</details>
