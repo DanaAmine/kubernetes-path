@@ -103,3 +103,11 @@ k label po web env=staging --overwrite
 k label po web env-
 ```
 </details>
+
+### Q14. Add annotation `owner=amine` to pod `web`.
+<details><summary>Answer</summary>
+
+```bash
+k annotate po web owner=amine
+```
+</details>
