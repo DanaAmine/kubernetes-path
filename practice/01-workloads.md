@@ -111,3 +111,11 @@ k label po web env-
 k annotate po web owner=amine
 ```
 </details>
+
+### Q15. List pods sorted by creation time.
+<details><summary>Answer</summary>
+
+```bash
+k get po --sort-by=.metadata.creationTimestamp
+```
+</details>
