@@ -119,3 +119,11 @@ k annotate po web owner=amine
 k get po --sort-by=.metadata.creationTimestamp
 ```
 </details>
+
+### Q16. Print name and image of every pod in kube-system.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system get po -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.containers[*].image}{"\n"}{end}'
+```
+</details>
