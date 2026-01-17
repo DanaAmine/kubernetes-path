@@ -127,3 +127,11 @@ k get po --sort-by=.metadata.creationTimestamp
 k -n kube-system get po -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.spec.containers[*].image}{"\n"}{end}'
 ```
 </details>
+
+### Q17. Create deployment `api` with image nginx:1.25 and 3 replicas.
+<details><summary>Answer</summary>
+
+```bash
+k create deploy api --image=nginx:1.25 --replicas=3
+```
+</details>
