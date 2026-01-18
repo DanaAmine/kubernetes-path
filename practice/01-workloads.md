@@ -135,3 +135,11 @@ k -n kube-system get po -o jsonpath='{range .items[*]}{.metadata.name}{"\t"}{.sp
 k create deploy api --image=nginx:1.25 --replicas=3
 ```
 </details>
+
+### Q18. Scale deployment `api` to 6 replicas.
+<details><summary>Answer</summary>
+
+```bash
+k scale deploy api --replicas=6
+```
+</details>
