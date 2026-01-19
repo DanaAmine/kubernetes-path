@@ -143,3 +143,11 @@ k create deploy api --image=nginx:1.25 --replicas=3
 k scale deploy api --replicas=6
 ```
 </details>
+
+### Q19. Update the image of `api` to nginx:1.27 and record a change cause.
+<details><summary>Answer</summary>
+
+```bash
+k set image deploy/api nginx=nginx:1.27 && k annotate deploy/api kubernetes.io/change-cause="upgrade to 1.27"
+```
+</details>
