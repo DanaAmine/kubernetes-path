@@ -151,3 +151,11 @@ k scale deploy api --replicas=6
 k set image deploy/api nginx=nginx:1.27 && k annotate deploy/api kubernetes.io/change-cause="upgrade to 1.27"
 ```
 </details>
+
+### Q20. Check the rollout status of `api`.
+<details><summary>Answer</summary>
+
+```bash
+k rollout status deploy/api
+```
+</details>
