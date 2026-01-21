@@ -159,3 +159,11 @@ k set image deploy/api nginx=nginx:1.27 && k annotate deploy/api kubernetes.io/c
 k rollout status deploy/api
 ```
 </details>
+
+### Q21. Show the rollout history of `api`.
+<details><summary>Answer</summary>
+
+```bash
+k rollout history deploy/api
+```
+</details>
