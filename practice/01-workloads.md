@@ -167,3 +167,11 @@ k rollout status deploy/api
 k rollout history deploy/api
 ```
 </details>
+
+### Q22. Show the details of revision 2 of `api`.
+<details><summary>Answer</summary>
+
+```bash
+k rollout history deploy/api --revision=2
+```
+</details>
