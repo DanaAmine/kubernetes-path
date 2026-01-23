@@ -175,3 +175,11 @@ k rollout history deploy/api
 k rollout history deploy/api --revision=2
 ```
 </details>
+
+### Q23. Roll back `api` to the previous revision.
+<details><summary>Answer</summary>
+
+```bash
+k rollout undo deploy/api
+```
+</details>
