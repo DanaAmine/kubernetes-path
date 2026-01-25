@@ -191,3 +191,11 @@ k rollout undo deploy/api
 k rollout undo deploy/api --to-revision=1
 ```
 </details>
+
+### Q25. Pause the rollout of `api`, change image and limits, then resume.
+<details><summary>Answer</summary>
+
+```bash
+k rollout pause deploy/api; k set image deploy/api nginx=nginx:1.26; k set resources deploy/api --limits=cpu=200m; k rollout resume deploy/api
+```
+</details>
