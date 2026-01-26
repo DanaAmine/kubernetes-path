@@ -199,3 +199,11 @@ k rollout undo deploy/api --to-revision=1
 k rollout pause deploy/api; k set image deploy/api nginx=nginx:1.26; k set resources deploy/api --limits=cpu=200m; k rollout resume deploy/api
 ```
 </details>
+
+### Q26. Restart all pods of `api` without changing the spec.
+<details><summary>Answer</summary>
+
+```bash
+k rollout restart deploy/api
+```
+</details>
