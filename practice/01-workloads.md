@@ -207,3 +207,11 @@ k rollout pause deploy/api; k set image deploy/api nginx=nginx:1.26; k set resou
 k rollout restart deploy/api
 ```
 </details>
+
+### Q27. Switch the strategy of `api` to Recreate.
+<details><summary>Answer</summary>
+
+```bash
+k patch deploy api -p '{"spec":{"strategy":{"type":"Recreate","rollingUpdate":null}}}'
+```
+</details>
