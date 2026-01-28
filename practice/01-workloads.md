@@ -215,3 +215,11 @@ k rollout restart deploy/api
 k patch deploy api -p '{"spec":{"strategy":{"type":"Recreate","rollingUpdate":null}}}'
 ```
 </details>
+
+### Q28. Set requests cpu=100m,memory=128Mi and limits cpu=200m,memory=256Mi on `api`.
+<details><summary>Answer</summary>
+
+```bash
+k set resources deploy/api --requests=cpu=100m,memory=128Mi --limits=cpu=200m,memory=256Mi
+```
+</details>
