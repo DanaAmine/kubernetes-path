@@ -223,3 +223,11 @@ k patch deploy api -p '{"spec":{"strategy":{"type":"Recreate","rollingUpdate":nu
 k set resources deploy/api --requests=cpu=100m,memory=128Mi --limits=cpu=200m,memory=256Mi
 ```
 </details>
+
+### Q29. Find the ReplicaSets that belong to deployment `api`.
+<details><summary>Answer</summary>
+
+```bash
+k get rs -l app=api
+```
+</details>
