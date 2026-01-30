@@ -231,3 +231,11 @@ k set resources deploy/api --requests=cpu=100m,memory=128Mi --limits=cpu=200m,me
 k get rs -l app=api
 ```
 </details>
+
+### Q30. Delete the pods of `api` and watch them come back.
+<details><summary>Answer</summary>
+
+```bash
+k delete po -l app=api --wait=false; k get po -l app=api -w
+```
+</details>
