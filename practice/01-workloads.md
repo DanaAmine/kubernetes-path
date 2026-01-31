@@ -239,3 +239,11 @@ k get rs -l app=api
 k delete po -l app=api --wait=false; k get po -l app=api -w
 ```
 </details>
+
+### Q31. Create ConfigMap `cfg` from literals `a=1` and `b=2`.
+<details><summary>Answer</summary>
+
+```bash
+k create cm cfg --from-literal=a=1 --from-literal=b=2
+```
+</details>
