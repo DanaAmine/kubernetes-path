@@ -247,3 +247,11 @@ k delete po -l app=api --wait=false; k get po -l app=api -w
 k create cm cfg --from-literal=a=1 --from-literal=b=2
 ```
 </details>
+
+### Q32. Create ConfigMap `nginx-conf` from the file nginx.conf.
+<details><summary>Answer</summary>
+
+```bash
+k create cm nginx-conf --from-file=nginx.conf
+```
+</details>
