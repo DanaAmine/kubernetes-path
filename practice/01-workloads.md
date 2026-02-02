@@ -255,3 +255,11 @@ k create cm cfg --from-literal=a=1 --from-literal=b=2
 k create cm nginx-conf --from-file=nginx.conf
 ```
 </details>
+
+### Q33. Create ConfigMap `envcfg` from the env file app.env.
+<details><summary>Answer</summary>
+
+```bash
+k create cm envcfg --from-env-file=app.env
+```
+</details>
