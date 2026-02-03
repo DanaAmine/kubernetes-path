@@ -263,3 +263,11 @@ k create cm nginx-conf --from-file=nginx.conf
 k create cm envcfg --from-env-file=app.env
 ```
 </details>
+
+### Q34. Inject all keys of ConfigMap `cfg` as env vars into `api`.
+<details><summary>Answer</summary>
+
+```bash
+k set env deploy/api --from=configmap/cfg
+```
+</details>
