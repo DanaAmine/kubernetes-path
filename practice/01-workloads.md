@@ -271,3 +271,11 @@ k create cm envcfg --from-env-file=app.env
 k set env deploy/api --from=configmap/cfg
 ```
 </details>
+
+### Q35. Inject only key `a` of ConfigMap `cfg` as env var `A_VALUE`.
+<details><summary>Answer</summary>
+
+```bash
+env: [{name: A_VALUE, valueFrom: {configMapKeyRef: {name: cfg, key: a}}}]
+```
+</details>
