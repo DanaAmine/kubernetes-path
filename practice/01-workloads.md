@@ -279,3 +279,11 @@ k set env deploy/api --from=configmap/cfg
 env: [{name: A_VALUE, valueFrom: {configMapKeyRef: {name: cfg, key: a}}}]
 ```
 </details>
+
+### Q36. Mount ConfigMap `nginx-conf` at /etc/nginx/conf.d.
+<details><summary>Answer</summary>
+
+```bash
+volumes: [{name: conf, configMap: {name: nginx-conf}}]   # volumeMounts: [{name: conf, mountPath: /etc/nginx/conf.d}]
+```
+</details>
