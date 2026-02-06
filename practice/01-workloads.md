@@ -287,3 +287,11 @@ env: [{name: A_VALUE, valueFrom: {configMapKeyRef: {name: cfg, key: a}}}]
 volumes: [{name: conf, configMap: {name: nginx-conf}}]   # volumeMounts: [{name: conf, mountPath: /etc/nginx/conf.d}]
 ```
 </details>
+
+### Q37. Create generic Secret `api-key` with `token=abc123`.
+<details><summary>Answer</summary>
+
+```bash
+k create secret generic api-key --from-literal=token=abc123
+```
+</details>
