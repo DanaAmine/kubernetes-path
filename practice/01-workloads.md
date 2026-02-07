@@ -295,3 +295,11 @@ volumes: [{name: conf, configMap: {name: nginx-conf}}]   # volumeMounts: [{name:
 k create secret generic api-key --from-literal=token=abc123
 ```
 </details>
+
+### Q38. Create a docker-registry Secret `regcred`.
+<details><summary>Answer</summary>
+
+```bash
+k create secret docker-registry regcred --docker-server=registry.example.com --docker-username=u --docker-password=p
+```
+</details>
