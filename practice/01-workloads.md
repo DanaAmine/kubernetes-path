@@ -303,3 +303,11 @@ k create secret generic api-key --from-literal=token=abc123
 k create secret docker-registry regcred --docker-server=registry.example.com --docker-username=u --docker-password=p
 ```
 </details>
+
+### Q39. Use Secret `regcred` to pull a private image.
+<details><summary>Answer</summary>
+
+```bash
+spec: {imagePullSecrets: [{name: regcred}], containers: [...]}
+```
+</details>
