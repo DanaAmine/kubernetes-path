@@ -311,3 +311,11 @@ k create secret docker-registry regcred --docker-server=registry.example.com --d
 spec: {imagePullSecrets: [{name: regcred}], containers: [...]}
 ```
 </details>
+
+### Q40. Decode key `token` of Secret `api-key`.
+<details><summary>Answer</summary>
+
+```bash
+k get secret api-key -o jsonpath='{.data.token}' | base64 -d
+```
+</details>
