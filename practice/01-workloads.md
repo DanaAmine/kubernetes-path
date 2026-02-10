@@ -319,3 +319,11 @@ spec: {imagePullSecrets: [{name: regcred}], containers: [...]}
 k get secret api-key -o jsonpath='{.data.token}' | base64 -d
 ```
 </details>
+
+### Q41. Make Secret `api-key` immutable.
+<details><summary>Answer</summary>
+
+```bash
+k patch secret api-key -p '{"immutable":true}'
+```
+</details>
