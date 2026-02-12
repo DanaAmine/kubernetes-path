@@ -335,3 +335,11 @@ k patch secret api-key -p '{"immutable":true}'
 k create job once --image=busybox:1.36 -- echo done
 ```
 </details>
+
+### Q43. Run CronJob `backup` right now as a Job.
+<details><summary>Answer</summary>
+
+```bash
+k create job backup-manual --from=cronjob/backup
+```
+</details>
