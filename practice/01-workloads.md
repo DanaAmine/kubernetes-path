@@ -343,3 +343,11 @@ k create job once --image=busybox:1.36 -- echo done
 k create job backup-manual --from=cronjob/backup
 ```
 </details>
+
+### Q44. Make a Job run 10 completions, 3 at a time.
+<details><summary>Answer</summary>
+
+```bash
+spec: {completions: 10, parallelism: 3}
+```
+</details>
