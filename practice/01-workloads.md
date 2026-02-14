@@ -351,3 +351,11 @@ k create job backup-manual --from=cronjob/backup
 spec: {completions: 10, parallelism: 3}
 ```
 </details>
+
+### Q45. Make a Job give up after 2 retries or 60 seconds.
+<details><summary>Answer</summary>
+
+```bash
+spec: {backoffLimit: 2, activeDeadlineSeconds: 60}
+```
+</details>
