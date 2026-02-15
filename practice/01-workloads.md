@@ -359,3 +359,11 @@ spec: {completions: 10, parallelism: 3}
 spec: {backoffLimit: 2, activeDeadlineSeconds: 60}
 ```
 </details>
+
+### Q46. Delete a finished Job automatically after 100 seconds.
+<details><summary>Answer</summary>
+
+```bash
+spec: {ttlSecondsAfterFinished: 100}
+```
+</details>
