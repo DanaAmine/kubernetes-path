@@ -367,3 +367,11 @@ spec: {backoffLimit: 2, activeDeadlineSeconds: 60}
 spec: {ttlSecondsAfterFinished: 100}
 ```
 </details>
+
+### Q47. Create CronJob `tick` that runs every 15 minutes.
+<details><summary>Answer</summary>
+
+```bash
+k create cronjob tick --image=busybox:1.36 --schedule="*/15 * * * *" -- date
+```
+</details>
