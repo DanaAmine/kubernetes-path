@@ -375,3 +375,11 @@ spec: {ttlSecondsAfterFinished: 100}
 k create cronjob tick --image=busybox:1.36 --schedule="*/15 * * * *" -- date
 ```
 </details>
+
+### Q48. Suspend CronJob `tick`.
+<details><summary>Answer</summary>
+
+```bash
+k patch cronjob tick -p '{"spec":{"suspend":true}}'
+```
+</details>
