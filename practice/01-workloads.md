@@ -383,3 +383,11 @@ k create cronjob tick --image=busybox:1.36 --schedule="*/15 * * * *" -- date
 k patch cronjob tick -p '{"spec":{"suspend":true}}'
 ```
 </details>
+
+### Q49. Prevent CronJob `tick` from running concurrently.
+<details><summary>Answer</summary>
+
+```bash
+k patch cronjob tick -p '{"spec":{"concurrencyPolicy":"Forbid"}}'
+```
+</details>
