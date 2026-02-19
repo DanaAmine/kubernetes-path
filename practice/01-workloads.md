@@ -391,3 +391,11 @@ k patch cronjob tick -p '{"spec":{"suspend":true}}'
 k patch cronjob tick -p '{"spec":{"concurrencyPolicy":"Forbid"}}'
 ```
 </details>
+
+### Q50. Create a DaemonSet quickly (there is no `k create ds`).
+<details><summary>Answer</summary>
+
+```bash
+k create deploy ds --image=nginx --dry-run=client -o yaml > ds.yaml   # kind: DaemonSet, remove replicas, strategy, status
+```
+</details>
