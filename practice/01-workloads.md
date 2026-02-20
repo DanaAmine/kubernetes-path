@@ -399,3 +399,11 @@ k patch cronjob tick -p '{"spec":{"concurrencyPolicy":"Forbid"}}'
 k create deploy ds --image=nginx --dry-run=client -o yaml > ds.yaml   # kind: DaemonSet, remove replicas, strategy, status
 ```
 </details>
+
+### Q51. Make a DaemonSet run on control-plane nodes too.
+<details><summary>Answer</summary>
+
+```bash
+tolerations: [{key: node-role.kubernetes.io/control-plane, operator: Exists, effect: NoSchedule}]
+```
+</details>
