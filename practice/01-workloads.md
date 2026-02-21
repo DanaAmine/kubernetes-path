@@ -407,3 +407,11 @@ k create deploy ds --image=nginx --dry-run=client -o yaml > ds.yaml   # kind: Da
 tolerations: [{key: node-role.kubernetes.io/control-plane, operator: Exists, effect: NoSchedule}]
 ```
 </details>
+
+### Q52. StatefulSet `db` with 3 replicas and headless service `db`: pod names and DNS?
+<details><summary>Answer</summary>
+
+```bash
+db-0, db-1, db-2   # db-0.db.<ns>.svc.cluster.local
+```
+</details>
