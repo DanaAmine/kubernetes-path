@@ -415,3 +415,11 @@ tolerations: [{key: node-role.kubernetes.io/control-plane, operator: Exists, eff
 db-0, db-1, db-2   # db-0.db.<ns>.svc.cluster.local
 ```
 </details>
+
+### Q53. Add an init container that waits until service `db` resolves.
+<details><summary>Answer</summary>
+
+```bash
+initContainers: [{name: wait, image: busybox:1.36, command: [sh, -c, "until nslookup db; do sleep 2; done"]}]
+```
+</details>
