@@ -423,3 +423,11 @@ db-0, db-1, db-2   # db-0.db.<ns>.svc.cluster.local
 initContainers: [{name: wait, image: busybox:1.36, command: [sh, -c, "until nslookup db; do sleep 2; done"]}]
 ```
 </details>
+
+### Q54. Add a sidecar that tails /var/log/app.log from a shared emptyDir.
+<details><summary>Answer</summary>
+
+```bash
+containers: [..., {name: tail, image: busybox:1.36, command: [sh, -c, "tail -F /var/log/app.log"], volumeMounts: [{name: logs, mountPath: /var/log}]}]
+```
+</details>
