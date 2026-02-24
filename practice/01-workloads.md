@@ -431,3 +431,11 @@ initContainers: [{name: wait, image: busybox:1.36, command: [sh, -c, "until nslo
 containers: [..., {name: tail, image: busybox:1.36, command: [sh, -c, "tail -F /var/log/app.log"], volumeMounts: [{name: logs, mountPath: /var/log}]}]
 ```
 </details>
+
+### Q55. Declare a native sidecar container. Why use it?
+<details><summary>Answer</summary>
+
+```bash
+initContainers: [{name: proxy, image: envoyproxy/envoy:v1.31.0, restartPolicy: Always}]   # starts before and stops after the app containers
+```
+</details>
