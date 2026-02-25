@@ -439,3 +439,11 @@ containers: [..., {name: tail, image: busybox:1.36, command: [sh, -c, "tail -F /
 initContainers: [{name: proxy, image: envoyproxy/envoy:v1.31.0, restartPolicy: Always}]   # starts before and stops after the app containers
 ```
 </details>
+
+### Q56. Run a pod as user 1000, group 3000, fsGroup 2000.
+<details><summary>Answer</summary>
+
+```bash
+securityContext: {runAsUser: 1000, runAsGroup: 3000, fsGroup: 2000}
+```
+</details>
