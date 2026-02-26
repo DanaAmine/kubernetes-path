@@ -447,3 +447,11 @@ initContainers: [{name: proxy, image: envoyproxy/envoy:v1.31.0, restartPolicy: A
 securityContext: {runAsUser: 1000, runAsGroup: 3000, fsGroup: 2000}
 ```
 </details>
+
+### Q57. Make a container's root filesystem read-only.
+<details><summary>Answer</summary>
+
+```bash
+containers: [{..., securityContext: {readOnlyRootFilesystem: true}}]
+```
+</details>
