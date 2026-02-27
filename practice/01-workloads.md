@@ -455,3 +455,11 @@ securityContext: {runAsUser: 1000, runAsGroup: 3000, fsGroup: 2000}
 containers: [{..., securityContext: {readOnlyRootFilesystem: true}}]
 ```
 </details>
+
+### Q58. Drop all capabilities and add NET_BIND_SERVICE.
+<details><summary>Answer</summary>
+
+```bash
+securityContext: {capabilities: {drop: [ALL], add: [NET_BIND_SERVICE]}}
+```
+</details>
