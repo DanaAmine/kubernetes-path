@@ -463,3 +463,11 @@ containers: [{..., securityContext: {readOnlyRootFilesystem: true}}]
 securityContext: {capabilities: {drop: [ALL], add: [NET_BIND_SERVICE]}}
 ```
 </details>
+
+### Q59. Schedule pod `fast` on nodes labelled `disk=ssd`.
+<details><summary>Answer</summary>
+
+```bash
+spec: {nodeSelector: {disk: ssd}}
+```
+</details>
