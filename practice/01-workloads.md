@@ -471,3 +471,11 @@ securityContext: {capabilities: {drop: [ALL], add: [NET_BIND_SERVICE]}}
 spec: {nodeSelector: {disk: ssd}}
 ```
 </details>
+
+### Q60. Place a pod on node `w1` directly, bypassing the scheduler.
+<details><summary>Answer</summary>
+
+```bash
+spec: {nodeName: w1}
+```
+</details>
