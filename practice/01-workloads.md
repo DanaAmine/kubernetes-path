@@ -479,3 +479,11 @@ spec: {nodeSelector: {disk: ssd}}
 spec: {nodeName: w1}
 ```
 </details>
+
+### Q61. Require node label `zone` in (a, b) with node affinity.
+<details><summary>Answer</summary>
+
+```bash
+requiredDuringSchedulingIgnoredDuringExecution: {nodeSelectorTerms: [{matchExpressions: [{key: zone, operator: In, values: [a, b]}]}]}
+```
+</details>
