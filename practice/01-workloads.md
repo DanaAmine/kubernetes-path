@@ -487,3 +487,11 @@ spec: {nodeName: w1}
 requiredDuringSchedulingIgnoredDuringExecution: {nodeSelectorTerms: [{matchExpressions: [{key: zone, operator: In, values: [a, b]}]}]}
 ```
 </details>
+
+### Q62. Run at most one `api` pod per node with pod anti-affinity.
+<details><summary>Answer</summary>
+
+```bash
+podAntiAffinity: {requiredDuringSchedulingIgnoredDuringExecution: [{labelSelector: {matchLabels: {app: api}}, topologyKey: kubernetes.io/hostname}]}
+```
+</details>
