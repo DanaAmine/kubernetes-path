@@ -495,3 +495,11 @@ requiredDuringSchedulingIgnoredDuringExecution: {nodeSelectorTerms: [{matchExpre
 podAntiAffinity: {requiredDuringSchedulingIgnoredDuringExecution: [{labelSelector: {matchLabels: {app: api}}, topologyKey: kubernetes.io/hostname}]}
 ```
 </details>
+
+### Q63. Place `cache` pods on the same nodes as `api` pods.
+<details><summary>Answer</summary>
+
+```bash
+podAffinity: {requiredDuringSchedulingIgnoredDuringExecution: [{labelSelector: {matchLabels: {app: api}}, topologyKey: kubernetes.io/hostname}]}
+```
+</details>
