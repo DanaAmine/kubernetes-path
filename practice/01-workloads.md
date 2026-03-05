@@ -503,3 +503,11 @@ podAntiAffinity: {requiredDuringSchedulingIgnoredDuringExecution: [{labelSelecto
 podAffinity: {requiredDuringSchedulingIgnoredDuringExecution: [{labelSelector: {matchLabels: {app: api}}, topologyKey: kubernetes.io/hostname}]}
 ```
 </details>
+
+### Q64. Spread `api` pods evenly across zones.
+<details><summary>Answer</summary>
+
+```bash
+topologySpreadConstraints: [{maxSkew: 1, topologyKey: topology.kubernetes.io/zone, whenUnsatisfiable: DoNotSchedule, labelSelector: {matchLabels: {app: api}}}]
+```
+</details>
