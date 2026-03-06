@@ -511,3 +511,11 @@ podAffinity: {requiredDuringSchedulingIgnoredDuringExecution: [{labelSelector: {
 topologySpreadConstraints: [{maxSkew: 1, topologyKey: topology.kubernetes.io/zone, whenUnsatisfiable: DoNotSchedule, labelSelector: {matchLabels: {app: api}}}]
 ```
 </details>
+
+### Q65. Taint node `w2` so only pods tolerating `team=data` run there.
+<details><summary>Answer</summary>
+
+```bash
+k taint node w2 team=data:NoSchedule
+```
+</details>
