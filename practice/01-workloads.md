@@ -519,3 +519,11 @@ topologySpreadConstraints: [{maxSkew: 1, topologyKey: topology.kubernetes.io/zon
 k taint node w2 team=data:NoSchedule
 ```
 </details>
+
+### Q66. Also evict running pods without the toleration from `w2`.
+<details><summary>Answer</summary>
+
+```bash
+k taint node w2 team=data:NoExecute
+```
+</details>
