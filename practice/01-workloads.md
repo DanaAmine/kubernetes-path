@@ -527,3 +527,11 @@ k taint node w2 team=data:NoSchedule
 k taint node w2 team=data:NoExecute
 ```
 </details>
+
+### Q67. Tolerate any taint with key `team`.
+<details><summary>Answer</summary>
+
+```bash
+tolerations: [{key: team, operator: Exists}]
+```
+</details>
