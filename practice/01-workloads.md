@@ -535,3 +535,11 @@ k taint node w2 team=data:NoExecute
 tolerations: [{key: team, operator: Exists}]
 ```
 </details>
+
+### Q68. Create PriorityClass `high` with value 1000000.
+<details><summary>Answer</summary>
+
+```bash
+k create priorityclass high --value=1000000 --description="critical apps"
+```
+</details>
