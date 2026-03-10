@@ -543,3 +543,11 @@ tolerations: [{key: team, operator: Exists}]
 k create priorityclass high --value=1000000 --description="critical apps"
 ```
 </details>
+
+### Q69. Use PriorityClass `high` in a pod.
+<details><summary>Answer</summary>
+
+```bash
+spec: {priorityClassName: high}
+```
+</details>
