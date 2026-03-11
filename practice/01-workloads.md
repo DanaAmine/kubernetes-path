@@ -551,3 +551,11 @@ k create priorityclass high --value=1000000 --description="critical apps"
 spec: {priorityClassName: high}
 ```
 </details>
+
+### Q70. Keep at least 2 `api` pods available during voluntary disruptions.
+<details><summary>Answer</summary>
+
+```bash
+k create pdb api-pdb --selector=app=api --min-available=2
+```
+</details>
