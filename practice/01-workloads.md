@@ -559,3 +559,11 @@ spec: {priorityClassName: high}
 k create pdb api-pdb --selector=app=api --min-available=2
 ```
 </details>
+
+### Q71. Autoscale `api` between 2 and 10 replicas at 70% CPU.
+<details><summary>Answer</summary>
+
+```bash
+k autoscale deploy api --min=2 --max=10 --cpu-percent=70
+```
+</details>
