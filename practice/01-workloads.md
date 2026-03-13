@@ -567,3 +567,11 @@ k create pdb api-pdb --selector=app=api --min-available=2
 k autoscale deploy api --min=2 --max=10 --cpu-percent=70
 ```
 </details>
+
+### Q72. Show current HPA targets and replicas.
+<details><summary>Answer</summary>
+
+```bash
+k get hpa
+```
+</details>
