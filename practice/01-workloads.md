@@ -575,3 +575,11 @@ k autoscale deploy api --min=2 --max=10 --cpu-percent=70
 k get hpa
 ```
 </details>
+
+### Q73. Find the QoS class of pod `web`.
+<details><summary>Answer</summary>
+
+```bash
+k get po web -o jsonpath='{.status.qosClass}'
+```
+</details>
