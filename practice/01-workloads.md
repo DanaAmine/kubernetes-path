@@ -583,3 +583,11 @@ k get hpa
 k get po web -o jsonpath='{.status.qosClass}'
 ```
 </details>
+
+### Q74. Make pod `web` Guaranteed QoS.
+<details><summary>Answer</summary>
+
+```bash
+resources: {requests: {cpu: 200m, memory: 256Mi}, limits: {cpu: 200m, memory: 256Mi}}
+```
+</details>
