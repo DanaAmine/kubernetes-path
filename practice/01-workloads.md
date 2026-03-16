@@ -591,3 +591,11 @@ k get po web -o jsonpath='{.status.qosClass}'
 resources: {requests: {cpu: 200m, memory: 256Mi}, limits: {cpu: 200m, memory: 256Mi}}
 ```
 </details>
+
+### Q75. Limit namespace `dev` to 5 pods.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create quota q --hard=pods=5
+```
+</details>
