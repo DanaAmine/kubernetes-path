@@ -599,3 +599,11 @@ resources: {requests: {cpu: 200m, memory: 256Mi}, limits: {cpu: 200m, memory: 25
 k -n dev create quota q --hard=pods=5
 ```
 </details>
+
+### Q76. Create a static pod on node `w1`.
+<details><summary>Answer</summary>
+
+```bash
+ssh w1 && k run static --image=nginx --dry-run=client -o yaml > /etc/kubernetes/manifests/static.yaml
+```
+</details>
