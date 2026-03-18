@@ -607,3 +607,11 @@ k -n dev create quota q --hard=pods=5
 ssh w1 && k run static --image=nginx --dry-run=client -o yaml > /etc/kubernetes/manifests/static.yaml
 ```
 </details>
+
+### Q77. Find the static pod path used by the kubelet.
+<details><summary>Answer</summary>
+
+```bash
+grep staticPodPath /var/lib/kubelet/config.yaml
+```
+</details>
