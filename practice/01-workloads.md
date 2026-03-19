@@ -615,3 +615,11 @@ ssh w1 && k run static --image=nginx --dry-run=client -o yaml > /etc/kubernetes/
 grep staticPodPath /var/lib/kubelet/config.yaml
 ```
 </details>
+
+### Q78. Delete pod `web` immediately.
+<details><summary>Answer</summary>
+
+```bash
+k delete po web --force --grace-period=0
+```
+</details>
