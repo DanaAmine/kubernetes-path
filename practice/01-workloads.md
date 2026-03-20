@@ -623,3 +623,11 @@ grep staticPodPath /var/lib/kubelet/config.yaml
 k delete po web --force --grace-period=0
 ```
 </details>
+
+### Q79. Replace a pod with an edited YAML in one command.
+<details><summary>Answer</summary>
+
+```bash
+k replace --force -f pod.yaml
+```
+</details>
