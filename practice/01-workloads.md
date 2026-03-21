@@ -631,3 +631,11 @@ k delete po web --force --grace-period=0
 k replace --force -f pod.yaml
 ```
 </details>
+
+### Q80. Show every field under pod.spec.affinity.
+<details><summary>Answer</summary>
+
+```bash
+k explain pod.spec.affinity --recursive
+```
+</details>
