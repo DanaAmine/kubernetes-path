@@ -639,3 +639,11 @@ k replace --force -f pod.yaml
 k explain pod.spec.affinity --recursive
 ```
 </details>
+
+### Q81. Copy a file from pod `web` to your machine.
+<details><summary>Answer</summary>
+
+```bash
+k cp web:/etc/nginx/nginx.conf ./nginx.conf
+```
+</details>
