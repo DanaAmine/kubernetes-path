@@ -7,3 +7,11 @@
 k expose deploy api --port=80
 ```
 </details>
+
+### Q83. Expose pod `web` on port 8080, targeting container port 80.
+<details><summary>Answer</summary>
+
+```bash
+k expose po web --port=8080 --target-port=80
+```
+</details>
