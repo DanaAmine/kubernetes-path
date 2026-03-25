@@ -15,3 +15,11 @@ k expose deploy api --port=80
 k expose po web --port=8080 --target-port=80
 ```
 </details>
+
+### Q84. Create NodePort service `api-np` for `api` on node port 30500.
+<details><summary>Answer</summary>
+
+```bash
+k create svc nodeport api-np --tcp=80:80 --node-port=30500 && k set selector svc api-np app=api
+```
+</details>
