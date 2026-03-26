@@ -23,3 +23,11 @@ k expose po web --port=8080 --target-port=80
 k create svc nodeport api-np --tcp=80:80 --node-port=30500 && k set selector svc api-np app=api
 ```
 </details>
+
+### Q85. Create a ClusterIP service with no selector.
+<details><summary>Answer</summary>
+
+```bash
+k create service clusterip ext --tcp=80:80
+```
+</details>
