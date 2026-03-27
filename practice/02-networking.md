@@ -31,3 +31,11 @@ k create svc nodeport api-np --tcp=80:80 --node-port=30500 && k set selector svc
 k create service clusterip ext --tcp=80:80
 ```
 </details>
+
+### Q86. Create headless service `db` for pods labelled app=db.
+<details><summary>Answer</summary>
+
+```bash
+k create svc clusterip db --clusterip=None --tcp=5432:5432 && k set selector svc db app=db
+```
+</details>
