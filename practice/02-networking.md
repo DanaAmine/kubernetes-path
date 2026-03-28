@@ -39,3 +39,11 @@ k create service clusterip ext --tcp=80:80
 k create svc clusterip db --clusterip=None --tcp=5432:5432 && k set selector svc db app=db
 ```
 </details>
+
+### Q87. Create ExternalName service `google` for www.google.com.
+<details><summary>Answer</summary>
+
+```bash
+k create service externalname google --external-name=www.google.com
+```
+</details>
