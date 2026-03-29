@@ -47,3 +47,11 @@ k create svc clusterip db --clusterip=None --tcp=5432:5432 && k set selector svc
 k create service externalname google --external-name=www.google.com
 ```
 </details>
+
+### Q88. Create a LoadBalancer service for `api`.
+<details><summary>Answer</summary>
+
+```bash
+k expose deploy api --name=api-lb --type=LoadBalancer --port=80
+```
+</details>
