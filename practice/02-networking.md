@@ -55,3 +55,11 @@ k create service externalname google --external-name=www.google.com
 k expose deploy api --name=api-lb --type=LoadBalancer --port=80
 ```
 </details>
+
+### Q89. List the EndpointSlices of service `api`.
+<details><summary>Answer</summary>
+
+```bash
+k get endpointslices -l kubernetes.io/service-name=api
+```
+</details>
