@@ -63,3 +63,11 @@ k expose deploy api --name=api-lb --type=LoadBalancer --port=80
 k get endpointslices -l kubernetes.io/service-name=api
 ```
 </details>
+
+### Q90. Service `api` has no endpoints: first check.
+<details><summary>Answer</summary>
+
+```bash
+k get svc api -o jsonpath='{.spec.selector}'; k get po --show-labels   # selector must match pod labels
+```
+</details>
