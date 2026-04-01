@@ -71,3 +71,11 @@ k get endpointslices -l kubernetes.io/service-name=api
 k get svc api -o jsonpath='{.spec.selector}'; k get po --show-labels   # selector must match pod labels
 ```
 </details>
+
+### Q91. Get the ClusterIP of service `api`.
+<details><summary>Answer</summary>
+
+```bash
+k get svc api -o jsonpath='{.spec.clusterIP}'
+```
+</details>
