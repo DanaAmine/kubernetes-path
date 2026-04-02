@@ -79,3 +79,11 @@ k get svc api -o jsonpath='{.spec.selector}'; k get po --show-labels   # selecto
 k get svc api -o jsonpath='{.spec.clusterIP}'
 ```
 </details>
+
+### Q92. Find the service CIDR of the cluster.
+<details><summary>Answer</summary>
+
+```bash
+grep service-cluster-ip-range /etc/kubernetes/manifests/kube-apiserver.yaml
+```
+</details>
