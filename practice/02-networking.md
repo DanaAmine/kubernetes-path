@@ -95,3 +95,11 @@ grep service-cluster-ip-range /etc/kubernetes/manifests/kube-apiserver.yaml
 k get nodes -o jsonpath='{range .items[*]}{.metadata.name} {.spec.podCIDR}{"\n"}{end}'
 ```
 </details>
+
+### Q94. Resolve service `api` in namespace `prod` from another namespace.
+<details><summary>Answer</summary>
+
+```bash
+nslookup api.prod.svc.cluster.local
+```
+</details>
