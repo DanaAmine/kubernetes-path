@@ -103,3 +103,11 @@ k get nodes -o jsonpath='{range .items[*]}{.metadata.name} {.spec.podCIDR}{"\n"}
 nslookup api.prod.svc.cluster.local
 ```
 </details>
+
+### Q95. Resolve pod IP 10.244.1.5 in namespace `prod` by DNS.
+<details><summary>Answer</summary>
+
+```bash
+nslookup 10-244-1-5.prod.pod.cluster.local
+```
+</details>
