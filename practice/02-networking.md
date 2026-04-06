@@ -111,3 +111,11 @@ nslookup api.prod.svc.cluster.local
 nslookup 10-244-1-5.prod.pod.cluster.local
 ```
 </details>
+
+### Q96. Check which DNS server a pod uses.
+<details><summary>Answer</summary>
+
+```bash
+k exec web -- cat /etc/resolv.conf
+```
+</details>
