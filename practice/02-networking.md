@@ -119,3 +119,11 @@ nslookup 10-244-1-5.prod.pod.cluster.local
 k exec web -- cat /etc/resolv.conf
 ```
 </details>
+
+### Q97. Find the CoreDNS service IP.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system get svc kube-dns
+```
+</details>
