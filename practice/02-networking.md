@@ -127,3 +127,11 @@ k exec web -- cat /etc/resolv.conf
 k -n kube-system get svc kube-dns
 ```
 </details>
+
+### Q98. Make CoreDNS forward `corp.local` to 10.0.0.53.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system edit cm coredns   # add block: corp.local:53 { forward . 10.0.0.53 }
+```
+</details>
