@@ -135,3 +135,11 @@ k -n kube-system get svc kube-dns
 k -n kube-system edit cm coredns   # add block: corp.local:53 { forward . 10.0.0.53 }
 ```
 </details>
+
+### Q99. Restart CoreDNS after a config change.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system rollout restart deploy coredns
+```
+</details>
