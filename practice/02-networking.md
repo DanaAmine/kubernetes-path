@@ -143,3 +143,11 @@ k -n kube-system edit cm coredns   # add block: corp.local:53 { forward . 10.0.0
 k -n kube-system rollout restart deploy coredns
 ```
 </details>
+
+### Q100. Give a pod a custom DNS config.
+<details><summary>Answer</summary>
+
+```bash
+spec: {dnsPolicy: None, dnsConfig: {nameservers: [1.1.1.1], searches: [corp.local]}}
+```
+</details>
