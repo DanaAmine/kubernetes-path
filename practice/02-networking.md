@@ -151,3 +151,11 @@ k -n kube-system rollout restart deploy coredns
 spec: {dnsPolicy: None, dnsConfig: {nameservers: [1.1.1.1], searches: [corp.local]}}
 ```
 </details>
+
+### Q101. Which mode is kube-proxy using?
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system get cm kube-proxy -o yaml | grep mode; k -n kube-system logs -l k8s-app=kube-proxy | grep -i proxier
+```
+</details>
