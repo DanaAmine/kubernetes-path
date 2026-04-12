@@ -159,3 +159,11 @@ spec: {dnsPolicy: None, dnsConfig: {nameservers: [1.1.1.1], searches: [corp.loca
 k -n kube-system get cm kube-proxy -o yaml | grep mode; k -n kube-system logs -l k8s-app=kube-proxy | grep -i proxier
 ```
 </details>
+
+### Q102. Where is the CNI configuration on a node?
+<details><summary>Answer</summary>
+
+```bash
+ls /etc/cni/net.d/ /opt/cni/bin/
+```
+</details>
