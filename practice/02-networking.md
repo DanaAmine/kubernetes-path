@@ -167,3 +167,11 @@ k -n kube-system get cm kube-proxy -o yaml | grep mode; k -n kube-system logs -l
 ls /etc/cni/net.d/ /opt/cni/bin/
 ```
 </details>
+
+### Q103. Which CNI plugin is installed?
+<details><summary>Answer</summary>
+
+```bash
+ls /etc/cni/net.d/; k -n kube-system get po | grep -Ei 'calico|cilium|flannel'
+```
+</details>
