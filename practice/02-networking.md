@@ -175,3 +175,11 @@ ls /etc/cni/net.d/ /opt/cni/bin/
 ls /etc/cni/net.d/; k -n kube-system get po | grep -Ei 'calico|cilium|flannel'
 ```
 </details>
+
+### Q104. Test connectivity from pod `a` to pod `b` on port 80.
+<details><summary>Answer</summary>
+
+```bash
+k exec a -- wget -qO- -T2 $(k get po b -o jsonpath='{.status.podIP}'):80
+```
+</details>
