@@ -183,3 +183,11 @@ ls /etc/cni/net.d/; k -n kube-system get po | grep -Ei 'calico|cilium|flannel'
 k exec a -- wget -qO- -T2 $(k get po b -o jsonpath='{.status.podIP}'):80
 ```
 </details>
+
+### Q105. Deny all ingress in namespace `prod`.
+<details><summary>Answer</summary>
+
+```bash
+spec: {podSelector: {}, policyTypes: [Ingress]}
+```
+</details>
