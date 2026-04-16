@@ -191,3 +191,11 @@ k exec a -- wget -qO- -T2 $(k get po b -o jsonpath='{.status.podIP}'):80
 spec: {podSelector: {}, policyTypes: [Ingress]}
 ```
 </details>
+
+### Q106. Deny all egress in namespace `prod`.
+<details><summary>Answer</summary>
+
+```bash
+spec: {podSelector: {}, policyTypes: [Egress]}
+```
+</details>
