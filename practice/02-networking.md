@@ -199,3 +199,11 @@ spec: {podSelector: {}, policyTypes: [Ingress]}
 spec: {podSelector: {}, policyTypes: [Egress]}
 ```
 </details>
+
+### Q107. Allow all ingress to every pod in namespace `prod`.
+<details><summary>Answer</summary>
+
+```bash
+spec: {podSelector: {}, ingress: [{}]}
+```
+</details>
