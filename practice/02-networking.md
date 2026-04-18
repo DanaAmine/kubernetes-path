@@ -207,3 +207,11 @@ spec: {podSelector: {}, policyTypes: [Egress]}
 spec: {podSelector: {}, ingress: [{}]}
 ```
 </details>
+
+### Q108. Allow ingress to `app=db` only from `app=api` on port 5432.
+<details><summary>Answer</summary>
+
+```bash
+spec: {podSelector: {matchLabels: {app: db}}, ingress: [{from: [{podSelector: {matchLabels: {app: api}}}], ports: [{port: 5432}]}]}
+```
+</details>
