@@ -215,3 +215,11 @@ spec: {podSelector: {}, ingress: [{}]}
 spec: {podSelector: {matchLabels: {app: db}}, ingress: [{from: [{podSelector: {matchLabels: {app: api}}}], ports: [{port: 5432}]}]}
 ```
 </details>
+
+### Q109. Allow ingress only from namespace `monitoring`.
+<details><summary>Answer</summary>
+
+```bash
+from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: monitoring}}}]
+```
+</details>
