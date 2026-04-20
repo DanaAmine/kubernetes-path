@@ -223,3 +223,11 @@ spec: {podSelector: {matchLabels: {app: db}}, ingress: [{from: [{podSelector: {m
 from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: monitoring}}}]
 ```
 </details>
+
+### Q110. Allow pods `role=web` in namespace `frontend` (AND rule).
+<details><summary>Answer</summary>
+
+```bash
+from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: frontend}}, podSelector: {matchLabels: {role: web}}}]   # one item = AND
+```
+</details>
