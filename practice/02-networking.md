@@ -231,3 +231,11 @@ from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: monitorin
 from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: frontend}}, podSelector: {matchLabels: {role: web}}}]   # one item = AND
 ```
 </details>
+
+### Q111. Allow namespace `frontend` OR pods `role=web` (OR rule).
+<details><summary>Answer</summary>
+
+```bash
+from: [{namespaceSelector: {...}}, {podSelector: {...}}]   # two items = OR
+```
+</details>
