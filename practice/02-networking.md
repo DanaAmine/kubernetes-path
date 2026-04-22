@@ -239,3 +239,11 @@ from: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: frontend}
 from: [{namespaceSelector: {...}}, {podSelector: {...}}]   # two items = OR
 ```
 </details>
+
+### Q112. Allow egress to 10.0.0.0/24 except 10.0.0.5.
+<details><summary>Answer</summary>
+
+```bash
+egress: [{to: [{ipBlock: {cidr: 10.0.0.0/24, except: [10.0.0.5/32]}}]}]
+```
+</details>
