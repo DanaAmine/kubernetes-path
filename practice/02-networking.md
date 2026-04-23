@@ -247,3 +247,11 @@ from: [{namespaceSelector: {...}}, {podSelector: {...}}]   # two items = OR
 egress: [{to: [{ipBlock: {cidr: 10.0.0.0/24, except: [10.0.0.5/32]}}]}]
 ```
 </details>
+
+### Q113. Allow DNS egress for all pods in a namespace.
+<details><summary>Answer</summary>
+
+```bash
+egress: [{to: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: kube-system}}}], ports: [{port: 53, protocol: UDP}, {port: 53, protocol: TCP}]}]
+```
+</details>
