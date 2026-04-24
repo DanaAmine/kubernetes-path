@@ -255,3 +255,11 @@ egress: [{to: [{ipBlock: {cidr: 10.0.0.0/24, except: [10.0.0.5/32]}}]}]
 egress: [{to: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: kube-system}}}], ports: [{port: 53, protocol: UDP}, {port: 53, protocol: TCP}]}]
 ```
 </details>
+
+### Q114. Allow ingress on ports 8000 to 9000.
+<details><summary>Answer</summary>
+
+```bash
+ports: [{protocol: TCP, port: 8000, endPort: 9000}]
+```
+</details>
