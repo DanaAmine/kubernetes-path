@@ -263,3 +263,11 @@ egress: [{to: [{namespaceSelector: {matchLabels: {kubernetes.io/metadata.name: k
 ports: [{protocol: TCP, port: 8000, endPort: 9000}]
 ```
 </details>
+
+### Q115. List NetworkPolicies in all namespaces.
+<details><summary>Answer</summary>
+
+```bash
+k get netpol -A
+```
+</details>
