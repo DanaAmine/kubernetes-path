@@ -271,3 +271,11 @@ ports: [{protocol: TCP, port: 8000, endPort: 9000}]
 k get netpol -A
 ```
 </details>
+
+### Q116. Which pods and rules does NetworkPolicy `np` cover?
+<details><summary>Answer</summary>
+
+```bash
+k describe netpol np
+```
+</details>
