@@ -279,3 +279,11 @@ k get netpol -A
 k describe netpol np
 ```
 </details>
+
+### Q117. Create Ingress `simple` routing host a.com to service `a:80`.
+<details><summary>Answer</summary>
+
+```bash
+k create ingress simple --rule="a.com/*=a:80"
+```
+</details>
