@@ -287,3 +287,11 @@ k describe netpol np
 k create ingress simple --rule="a.com/*=a:80"
 ```
 </details>
+
+### Q118. Create an Ingress with /a to svc-a and /b to svc-b.
+<details><summary>Answer</summary>
+
+```bash
+k create ingress two --rule="/a=svc-a:80" --rule="/b=svc-b:80"
+```
+</details>
