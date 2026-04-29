@@ -295,3 +295,11 @@ k create ingress simple --rule="a.com/*=a:80"
 k create ingress two --rule="/a=svc-a:80" --rule="/b=svc-b:80"
 ```
 </details>
+
+### Q119. Create an Ingress for a.com with TLS from Secret `tls-a`.
+<details><summary>Answer</summary>
+
+```bash
+k create ingress sec --rule="a.com/*=a:80,tls=tls-a"
+```
+</details>
