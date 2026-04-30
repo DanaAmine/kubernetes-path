@@ -303,3 +303,11 @@ k create ingress two --rule="/a=svc-a:80" --rule="/b=svc-b:80"
 k create ingress sec --rule="a.com/*=a:80,tls=tls-a"
 ```
 </details>
+
+### Q120. Create a TLS Secret from cert and key files.
+<details><summary>Answer</summary>
+
+```bash
+k create secret tls tls-a --cert=tls.crt --key=tls.key
+```
+</details>
