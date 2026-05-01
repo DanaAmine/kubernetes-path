@@ -311,3 +311,11 @@ k create ingress sec --rule="a.com/*=a:80,tls=tls-a"
 k create secret tls tls-a --cert=tls.crt --key=tls.key
 ```
 </details>
+
+### Q121. Create an Ingress that uses IngressClass `nginx`.
+<details><summary>Answer</summary>
+
+```bash
+k create ingress x --class=nginx --rule="/=a:80"
+```
+</details>
