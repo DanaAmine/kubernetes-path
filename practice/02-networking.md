@@ -319,3 +319,11 @@ k create secret tls tls-a --cert=tls.crt --key=tls.key
 k create ingress x --class=nginx --rule="/=a:80"
 ```
 </details>
+
+### Q122. Which IngressClass is the default?
+<details><summary>Answer</summary>
+
+```bash
+k get ingressclass -o yaml | grep is-default-class
+```
+</details>
