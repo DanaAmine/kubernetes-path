@@ -327,3 +327,11 @@ k create ingress x --class=nginx --rule="/=a:80"
 k get ingressclass -o yaml | grep is-default-class
 ```
 </details>
+
+### Q123. pathType Exact vs Prefix?
+<details><summary>Answer</summary>
+
+```bash
+Exact matches /foo only. Prefix matches /foo, /foo/ and /foo/bar (by path element).
+```
+</details>
