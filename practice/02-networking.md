@@ -335,3 +335,11 @@ k get ingressclass -o yaml | grep is-default-class
 Exact matches /foo only. Prefix matches /foo, /foo/ and /foo/bar (by path element).
 ```
 </details>
+
+### Q124. Rewrite the target path with ingress-nginx.
+<details><summary>Answer</summary>
+
+```bash
+metadata: {annotations: {nginx.ingress.kubernetes.io/rewrite-target: /}}
+```
+</details>
