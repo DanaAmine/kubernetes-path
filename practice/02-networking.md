@@ -343,3 +343,11 @@ Exact matches /foo only. Prefix matches /foo, /foo/ and /foo/bar (by path elemen
 metadata: {annotations: {nginx.ingress.kubernetes.io/rewrite-target: /}}
 ```
 </details>
+
+### Q125. Install the Gateway API standard CRDs.
+<details><summary>Answer</summary>
+
+```bash
+k apply -f https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.2.0/standard-install.yaml
+```
+</details>
