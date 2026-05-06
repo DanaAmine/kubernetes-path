@@ -351,3 +351,11 @@ metadata: {annotations: {nginx.ingress.kubernetes.io/rewrite-target: /}}
 k apply -f https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.2.0/standard-install.yaml
 ```
 </details>
+
+### Q126. List GatewayClasses and Gateways.
+<details><summary>Answer</summary>
+
+```bash
+k get gatewayclass,gateway -A
+```
+</details>
