@@ -359,3 +359,11 @@ k apply -f https://github.com/kubernetes-sigs/gateway-api/releases/download/v1.2
 k get gatewayclass,gateway -A
 ```
 </details>
+
+### Q127. Create a Gateway that listens on HTTP port 80.
+<details><summary>Answer</summary>
+
+```bash
+spec: {gatewayClassName: <class>, listeners: [{name: http, protocol: HTTP, port: 80}]}
+```
+</details>
