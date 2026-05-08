@@ -367,3 +367,11 @@ k get gatewayclass,gateway -A
 spec: {gatewayClassName: <class>, listeners: [{name: http, protocol: HTTP, port: 80}]}
 ```
 </details>
+
+### Q128. Attach an HTTPRoute to Gateway `gw` sending all traffic to `api:80`.
+<details><summary>Answer</summary>
+
+```bash
+spec: {parentRefs: [{name: gw}], rules: [{backendRefs: [{name: api, port: 80}]}]}
+```
+</details>
