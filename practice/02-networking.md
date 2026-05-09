@@ -375,3 +375,11 @@ spec: {gatewayClassName: <class>, listeners: [{name: http, protocol: HTTP, port:
 spec: {parentRefs: [{name: gw}], rules: [{backendRefs: [{name: api, port: 80}]}]}
 ```
 </details>
+
+### Q129. Route requests with header `x-version: v2` to `api-v2`.
+<details><summary>Answer</summary>
+
+```bash
+rules: [{matches: [{headers: [{name: x-version, value: v2}]}], backendRefs: [{name: api-v2, port: 80}]}]
+```
+</details>
