@@ -383,3 +383,11 @@ spec: {parentRefs: [{name: gw}], rules: [{backendRefs: [{name: api, port: 80}]}]
 rules: [{matches: [{headers: [{name: x-version, value: v2}]}], backendRefs: [{name: api-v2, port: 80}]}]
 ```
 </details>
+
+### Q130. Split traffic 80/20 between `api` and `api-v2`.
+<details><summary>Answer</summary>
+
+```bash
+backendRefs: [{name: api, port: 80, weight: 80}, {name: api-v2, port: 80, weight: 20}]
+```
+</details>
