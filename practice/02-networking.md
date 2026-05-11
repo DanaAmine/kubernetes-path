@@ -391,3 +391,11 @@ rules: [{matches: [{headers: [{name: x-version, value: v2}]}], backendRefs: [{na
 backendRefs: [{name: api, port: 80, weight: 80}, {name: api-v2, port: 80, weight: 20}]
 ```
 </details>
+
+### Q131. Redirect HTTP to HTTPS with an HTTPRoute.
+<details><summary>Answer</summary>
+
+```bash
+filters: [{type: RequestRedirect, requestRedirect: {scheme: https, statusCode: 301}}]
+```
+</details>
