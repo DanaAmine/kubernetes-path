@@ -399,3 +399,11 @@ backendRefs: [{name: api, port: 80, weight: 80}, {name: api-v2, port: 80, weight
 filters: [{type: RequestRedirect, requestRedirect: {scheme: https, statusCode: 301}}]
 ```
 </details>
+
+### Q132. Add a request header with an HTTPRoute.
+<details><summary>Answer</summary>
+
+```bash
+filters: [{type: RequestHeaderModifier, requestHeaderModifier: {add: [{name: x-env, value: prod}]}}]
+```
+</details>
