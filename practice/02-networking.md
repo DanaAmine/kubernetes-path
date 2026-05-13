@@ -407,3 +407,11 @@ filters: [{type: RequestRedirect, requestRedirect: {scheme: https, statusCode: 3
 filters: [{type: RequestHeaderModifier, requestHeaderModifier: {add: [{name: x-env, value: prod}]}}]
 ```
 </details>
+
+### Q133. Terminate TLS on a Gateway listener.
+<details><summary>Answer</summary>
+
+```bash
+listeners: [{name: https, protocol: HTTPS, port: 443, tls: {mode: Terminate, certificateRefs: [{name: tls-a}]}}]
+```
+</details>
