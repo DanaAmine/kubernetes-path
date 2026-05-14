@@ -415,3 +415,11 @@ filters: [{type: RequestHeaderModifier, requestHeaderModifier: {add: [{name: x-e
 listeners: [{name: https, protocol: HTTPS, port: 443, tls: {mode: Terminate, certificateRefs: [{name: tls-a}]}}]
 ```
 </details>
+
+### Q134. Let HTTPRoutes from every namespace attach to a listener.
+<details><summary>Answer</summary>
+
+```bash
+allowedRoutes: {namespaces: {from: All}}
+```
+</details>
