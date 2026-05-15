@@ -423,3 +423,11 @@ listeners: [{name: https, protocol: HTTPS, port: 443, tls: {mode: Terminate, cer
 allowedRoutes: {namespaces: {from: All}}
 ```
 </details>
+
+### Q135. An HTTPRoute points to a service in another namespace: what is needed?
+<details><summary>Answer</summary>
+
+```bash
+A ReferenceGrant in the service's namespace allowing HTTPRoutes from the route's namespace.
+```
+</details>
