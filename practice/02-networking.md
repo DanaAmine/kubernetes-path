@@ -431,3 +431,11 @@ allowedRoutes: {namespaces: {from: All}}
 A ReferenceGrant in the service's namespace allowing HTTPRoutes from the route's namespace.
 ```
 </details>
+
+### Q136. Find why an HTTPRoute is not accepted.
+<details><summary>Answer</summary>
+
+```bash
+k describe httproute <name>   # status.parents[].conditions
+```
+</details>
