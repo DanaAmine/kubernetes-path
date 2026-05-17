@@ -439,3 +439,11 @@ A ReferenceGrant in the service's namespace allowing HTTPRoutes from the route's
 k describe httproute <name>   # status.parents[].conditions
 ```
 </details>
+
+### Q137. Forward localhost:8080 to service `api` port 80.
+<details><summary>Answer</summary>
+
+```bash
+k port-forward svc/api 8080:80
+```
+</details>
