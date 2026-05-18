@@ -447,3 +447,11 @@ k describe httproute <name>   # status.parents[].conditions
 k port-forward svc/api 8080:80
 ```
 </details>
+
+### Q138. Call the API through kubectl proxy.
+<details><summary>Answer</summary>
+
+```bash
+k proxy --port=8001 & curl localhost:8001/api/v1/namespaces/default/pods
+```
+</details>
