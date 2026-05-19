@@ -455,3 +455,11 @@ k port-forward svc/api 8080:80
 k proxy --port=8001 & curl localhost:8001/api/v1/namespaces/default/pods
 ```
 </details>
+
+### Q139. Keep a client on the same backend pod.
+<details><summary>Answer</summary>
+
+```bash
+spec: {sessionAffinity: ClientIP}
+```
+</details>
