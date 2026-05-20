@@ -463,3 +463,11 @@ k proxy --port=8001 & curl localhost:8001/api/v1/namespaces/default/pods
 spec: {sessionAffinity: ClientIP}
 ```
 </details>
+
+### Q140. Preserve the client source IP on NodePort `api-np`.
+<details><summary>Answer</summary>
+
+```bash
+k patch svc api-np -p '{"spec":{"externalTrafficPolicy":"Local"}}'
+```
+</details>
