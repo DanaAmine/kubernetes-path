@@ -471,3 +471,11 @@ spec: {sessionAffinity: ClientIP}
 k patch svc api-np -p '{"spec":{"externalTrafficPolicy":"Local"}}'
 ```
 </details>
+
+### Q141. Change service `api` from ClusterIP to NodePort.
+<details><summary>Answer</summary>
+
+```bash
+k patch svc api -p '{"spec":{"type":"NodePort"}}'
+```
+</details>
