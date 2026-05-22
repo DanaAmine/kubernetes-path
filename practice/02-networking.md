@@ -479,3 +479,11 @@ k patch svc api-np -p '{"spec":{"externalTrafficPolicy":"Local"}}'
 k patch svc api -p '{"spec":{"type":"NodePort"}}'
 ```
 </details>
+
+### Q142. Find the node port assigned to `api-np`.
+<details><summary>Answer</summary>
+
+```bash
+k get svc api-np -o jsonpath='{.spec.ports[0].nodePort}'
+```
+</details>
