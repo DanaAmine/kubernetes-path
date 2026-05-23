@@ -487,3 +487,11 @@ k patch svc api -p '{"spec":{"type":"NodePort"}}'
 k get svc api-np -o jsonpath='{.spec.ports[0].nodePort}'
 ```
 </details>
+
+### Q143. What is the default NodePort range?
+<details><summary>Answer</summary>
+
+```bash
+30000-32767, set by --service-node-port-range on kube-apiserver.
+```
+</details>
