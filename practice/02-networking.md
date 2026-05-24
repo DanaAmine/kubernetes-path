@@ -495,3 +495,11 @@ k get svc api-np -o jsonpath='{.spec.ports[0].nodePort}'
 30000-32767, set by --service-node-port-range on kube-apiserver.
 ```
 </details>
+
+### Q144. Show the iptables rules kube-proxy made for service `api`.
+<details><summary>Answer</summary>
+
+```bash
+sudo iptables-save | grep 'default/api'
+```
+</details>
