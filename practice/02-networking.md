@@ -503,3 +503,11 @@ k get svc api-np -o jsonpath='{.spec.ports[0].nodePort}'
 sudo iptables-save | grep 'default/api'
 ```
 </details>
+
+### Q145. Check IP forwarding on a node.
+<details><summary>Answer</summary>
+
+```bash
+sysctl net.ipv4.ip_forward
+```
+</details>
