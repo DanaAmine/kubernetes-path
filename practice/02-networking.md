@@ -511,3 +511,11 @@ sudo iptables-save | grep 'default/api'
 sysctl net.ipv4.ip_forward
 ```
 </details>
+
+### Q146. List every node's InternalIP.
+<details><summary>Answer</summary>
+
+```bash
+k get nodes -o jsonpath='{range .items[*]}{.metadata.name} {.status.addresses[?(@.type=="InternalIP")].address}{"\n"}{end}'
+```
+</details>
