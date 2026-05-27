@@ -519,3 +519,11 @@ sysctl net.ipv4.ip_forward
 k get nodes -o jsonpath='{range .items[*]}{.metadata.name} {.status.addresses[?(@.type=="InternalIP")].address}{"\n"}{end}'
 ```
 </details>
+
+### Q147. Start a network debug pod with curl, dig and nc.
+<details><summary>Answer</summary>
+
+```bash
+k run net --image=nicolaka/netshoot --rm -it -- bash
+```
+</details>
