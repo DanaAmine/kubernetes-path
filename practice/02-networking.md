@@ -527,3 +527,11 @@ k get nodes -o jsonpath='{range .items[*]}{.metadata.name} {.status.addresses[?(
 k run net --image=nicolaka/netshoot --rm -it -- bash
 ```
 </details>
+
+### Q148. Check that kubernetes.default resolves.
+<details><summary>Answer</summary>
+
+```bash
+k run d --image=busybox:1.36 --rm -it --restart=Never -- nslookup kubernetes.default
+```
+</details>
