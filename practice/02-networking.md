@@ -535,3 +535,11 @@ k run net --image=nicolaka/netshoot --rm -it -- bash
 k run d --image=busybox:1.36 --rm -it --restart=Never -- nslookup kubernetes.default
 ```
 </details>
+
+### Q149. Expose two ports on one service.
+<details><summary>Answer</summary>
+
+```bash
+ports: [{name: http, port: 80, targetPort: 8080}, {name: metrics, port: 9090}]
+```
+</details>
