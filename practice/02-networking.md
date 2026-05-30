@@ -543,3 +543,11 @@ k run d --image=busybox:1.36 --rm -it --restart=Never -- nslookup kubernetes.def
 ports: [{name: http, port: 80, targetPort: 8080}, {name: metrics, port: 9090}]
 ```
 </details>
+
+### Q150. Use a named targetPort.
+<details><summary>Answer</summary>
+
+```bash
+targetPort: http   # matches containers[].ports[].name
+```
+</details>
