@@ -15,3 +15,11 @@ volumes: [{name: shared, emptyDir: {}}]   # mount it in both containers
 emptyDir: {medium: Memory, sizeLimit: 64Mi}
 ```
 </details>
+
+### Q153. Mount the node's /var/log read-only.
+<details><summary>Answer</summary>
+
+```bash
+volumes: [{name: logs, hostPath: {path: /var/log, type: Directory}}]   # volumeMounts: readOnly: true
+```
+</details>
