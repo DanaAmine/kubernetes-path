@@ -23,3 +23,11 @@ emptyDir: {medium: Memory, sizeLimit: 64Mi}
 volumes: [{name: logs, hostPath: {path: /var/log, type: Directory}}]   # volumeMounts: readOnly: true
 ```
 </details>
+
+### Q154. Create PV `pv1`: 2Gi, RWO, hostPath /mnt/pv1.
+<details><summary>Answer</summary>
+
+```bash
+spec: {capacity: {storage: 2Gi}, accessModes: [ReadWriteOnce], hostPath: {path: /mnt/pv1}}
+```
+</details>
