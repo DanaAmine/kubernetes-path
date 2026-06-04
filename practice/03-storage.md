@@ -31,3 +31,11 @@ volumes: [{name: logs, hostPath: {path: /var/log, type: Directory}}]   # volumeM
 spec: {capacity: {storage: 2Gi}, accessModes: [ReadWriteOnce], hostPath: {path: /mnt/pv1}}
 ```
 </details>
+
+### Q155. Create PVC `c1`: 1Gi, RWO, storageClassName manual.
+<details><summary>Answer</summary>
+
+```bash
+spec: {storageClassName: manual, accessModes: [ReadWriteOnce], resources: {requests: {storage: 1Gi}}}
+```
+</details>
