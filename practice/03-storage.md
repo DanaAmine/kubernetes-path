@@ -39,3 +39,11 @@ spec: {capacity: {storage: 2Gi}, accessModes: [ReadWriteOnce], hostPath: {path: 
 spec: {storageClassName: manual, accessModes: [ReadWriteOnce], resources: {requests: {storage: 1Gi}}}
 ```
 </details>
+
+### Q156. Why is PVC `c1` Pending?
+<details><summary>Answer</summary>
+
+```bash
+k describe pvc c1   # no PV with matching class/size/access mode, or WaitForFirstConsumer
+```
+</details>
