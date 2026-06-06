@@ -47,3 +47,11 @@ spec: {storageClassName: manual, accessModes: [ReadWriteOnce], resources: {reque
 k describe pvc c1   # no PV with matching class/size/access mode, or WaitForFirstConsumer
 ```
 </details>
+
+### Q157. Bind PVC `c1` to PV `pv1` explicitly.
+<details><summary>Answer</summary>
+
+```bash
+PVC spec: {volumeName: pv1}
+```
+</details>
