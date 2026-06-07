@@ -55,3 +55,11 @@ k describe pvc c1   # no PV with matching class/size/access mode, or WaitForFirs
 PVC spec: {volumeName: pv1}
 ```
 </details>
+
+### Q158. Mount PVC `c1` into a pod at /data.
+<details><summary>Answer</summary>
+
+```bash
+volumes: [{name: d, persistentVolumeClaim: {claimName: c1}}]   # volumeMounts: [{name: d, mountPath: /data}]
+```
+</details>
