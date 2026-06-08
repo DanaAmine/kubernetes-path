@@ -63,3 +63,11 @@ PVC spec: {volumeName: pv1}
 volumes: [{name: d, persistentVolumeClaim: {claimName: c1}}]   # volumeMounts: [{name: d, mountPath: /data}]
 ```
 </details>
+
+### Q159. List PVs sorted by capacity.
+<details><summary>Answer</summary>
+
+```bash
+k get pv --sort-by=.spec.capacity.storage
+```
+</details>
