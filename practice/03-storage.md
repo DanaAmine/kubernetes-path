@@ -71,3 +71,11 @@ volumes: [{name: d, persistentVolumeClaim: {claimName: c1}}]   # volumeMounts: [
 k get pv --sort-by=.spec.capacity.storage
 ```
 </details>
+
+### Q160. Change the reclaim policy of `pv1` to Retain.
+<details><summary>Answer</summary>
+
+```bash
+k patch pv pv1 -p '{"spec":{"persistentVolumeReclaimPolicy":"Retain"}}'
+```
+</details>
