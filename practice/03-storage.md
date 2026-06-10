@@ -79,3 +79,11 @@ k get pv --sort-by=.spec.capacity.storage
 k patch pv pv1 -p '{"spec":{"persistentVolumeReclaimPolicy":"Retain"}}'
 ```
 </details>
+
+### Q161. Make a Released PV Available again.
+<details><summary>Answer</summary>
+
+```bash
+k patch pv pv1 -p '{"spec":{"claimRef":null}}'
+```
+</details>
