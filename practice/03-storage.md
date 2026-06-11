@@ -87,3 +87,11 @@ k patch pv pv1 -p '{"spec":{"persistentVolumeReclaimPolicy":"Retain"}}'
 k patch pv pv1 -p '{"spec":{"claimRef":null}}'
 ```
 </details>
+
+### Q162. What happens to the data with reclaim policy Delete?
+<details><summary>Answer</summary>
+
+```bash
+Deleting the PVC deletes the PV and the underlying storage.
+```
+</details>
