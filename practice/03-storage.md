@@ -95,3 +95,11 @@ k patch pv pv1 -p '{"spec":{"claimRef":null}}'
 Deleting the PVC deletes the PV and the underlying storage.
 ```
 </details>
+
+### Q163. List StorageClasses and find the default.
+<details><summary>Answer</summary>
+
+```bash
+k get sc   # look for (default)
+```
+</details>
