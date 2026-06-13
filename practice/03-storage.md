@@ -103,3 +103,11 @@ Deleting the PVC deletes the PV and the underlying storage.
 k get sc   # look for (default)
 ```
 </details>
+
+### Q164. Make StorageClass `fast` the default.
+<details><summary>Answer</summary>
+
+```bash
+k patch sc fast -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-default-class":"true"}}}'
+```
+</details>
