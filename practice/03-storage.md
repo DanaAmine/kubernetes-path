@@ -111,3 +111,11 @@ k get sc   # look for (default)
 k patch sc fast -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-default-class":"true"}}}'
 ```
 </details>
+
+### Q165. Remove the default flag from StorageClass `standard`.
+<details><summary>Answer</summary>
+
+```bash
+k patch sc standard -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-default-class":"false"}}}'
+```
+</details>
