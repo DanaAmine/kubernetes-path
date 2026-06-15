@@ -119,3 +119,11 @@ k patch sc fast -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-d
 k patch sc standard -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/is-default-class":"false"}}}'
 ```
 </details>
+
+### Q166. Create StorageClass `slow` with WaitForFirstConsumer and Retain.
+<details><summary>Answer</summary>
+
+```bash
+{apiVersion: storage.k8s.io/v1, kind: StorageClass, metadata: {name: slow}, provisioner: rancher.io/local-path, reclaimPolicy: Retain, volumeBindingMode: WaitForFirstConsumer}
+```
+</details>
