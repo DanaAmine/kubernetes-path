@@ -127,3 +127,11 @@ k patch sc standard -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/
 {apiVersion: storage.k8s.io/v1, kind: StorageClass, metadata: {name: slow}, provisioner: rancher.io/local-path, reclaimPolicy: Retain, volumeBindingMode: WaitForFirstConsumer}
 ```
 </details>
+
+### Q167. Allow volume expansion on a StorageClass.
+<details><summary>Answer</summary>
+
+```bash
+allowVolumeExpansion: true
+```
+</details>
