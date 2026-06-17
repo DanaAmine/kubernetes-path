@@ -135,3 +135,11 @@ k patch sc standard -p '{"metadata":{"annotations":{"storageclass.kubernetes.io/
 allowVolumeExpansion: true
 ```
 </details>
+
+### Q168. Expand PVC `c1` to 2Gi.
+<details><summary>Answer</summary>
+
+```bash
+k patch pvc c1 -p '{"spec":{"resources":{"requests":{"storage":"2Gi"}}}}'
+```
+</details>
