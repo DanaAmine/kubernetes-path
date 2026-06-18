@@ -143,3 +143,11 @@ allowVolumeExpansion: true
 k patch pvc c1 -p '{"spec":{"resources":{"requests":{"storage":"2Gi"}}}}'
 ```
 </details>
+
+### Q169. Which CSI drivers are installed?
+<details><summary>Answer</summary>
+
+```bash
+k get csidrivers
+```
+</details>
