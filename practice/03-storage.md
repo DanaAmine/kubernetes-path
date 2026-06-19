@@ -151,3 +151,11 @@ k patch pvc c1 -p '{"spec":{"resources":{"requests":{"storage":"2Gi"}}}}'
 k get csidrivers
 ```
 </details>
+
+### Q170. Which nodes report CSI drivers?
+<details><summary>Answer</summary>
+
+```bash
+k get csinodes
+```
+</details>
