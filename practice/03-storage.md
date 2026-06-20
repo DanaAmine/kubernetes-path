@@ -159,3 +159,11 @@ k get csidrivers
 k get csinodes
 ```
 </details>
+
+### Q171. Show VolumeAttachments.
+<details><summary>Answer</summary>
+
+```bash
+k get volumeattachments
+```
+</details>
