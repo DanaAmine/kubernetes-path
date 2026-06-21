@@ -167,3 +167,11 @@ k get csinodes
 k get volumeattachments
 ```
 </details>
+
+### Q172. Explain RWO, ROX, RWX and RWOP.
+<details><summary>Answer</summary>
+
+```bash
+RWO: one node read-write. ROX: many nodes read-only. RWX: many nodes read-write. RWOP: one pod read-write.
+```
+</details>
