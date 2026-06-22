@@ -175,3 +175,11 @@ k get volumeattachments
 RWO: one node read-write. ROX: many nodes read-only. RWX: many nodes read-write. RWOP: one pod read-write.
 ```
 </details>
+
+### Q173. Names of PVCs created by StatefulSet volumeClaimTemplates?
+<details><summary>Answer</summary>
+
+```bash
+<template>-<statefulset>-<ordinal>, e.g. data-db-0
+```
+</details>
