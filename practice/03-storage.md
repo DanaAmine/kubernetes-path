@@ -183,3 +183,11 @@ RWO: one node read-write. ROX: many nodes read-only. RWX: many nodes read-write.
 <template>-<statefulset>-<ordinal>, e.g. data-db-0
 ```
 </details>
+
+### Q174. Does deleting a StatefulSet delete its PVCs?
+<details><summary>Answer</summary>
+
+```bash
+Not by default. See spec.persistentVolumeClaimRetentionPolicy.
+```
+</details>
