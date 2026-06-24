@@ -191,3 +191,11 @@ RWO: one node read-write. ROX: many nodes read-only. RWX: many nodes read-write.
 Not by default. See spec.persistentVolumeClaimRetentionPolicy.
 ```
 </details>
+
+### Q175. Mount one ConfigMap key as a single file.
+<details><summary>Answer</summary>
+
+```bash
+volumeMounts: [{name: cfg, mountPath: /etc/app/app.conf, subPath: app.conf}]
+```
+</details>
