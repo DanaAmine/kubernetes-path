@@ -199,3 +199,11 @@ Not by default. See spec.persistentVolumeClaimRetentionPolicy.
 volumeMounts: [{name: cfg, mountPath: /etc/app/app.conf, subPath: app.conf}]
 ```
 </details>
+
+### Q176. Why doesn't a subPath mount update when the ConfigMap changes?
+<details><summary>Answer</summary>
+
+```bash
+subPath is bind-mounted once. Only whole-volume mounts are refreshed by the kubelet.
+```
+</details>
