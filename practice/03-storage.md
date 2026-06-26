@@ -207,3 +207,11 @@ volumeMounts: [{name: cfg, mountPath: /etc/app/app.conf, subPath: app.conf}]
 subPath is bind-mounted once. Only whole-volume mounts are refreshed by the kubelet.
 ```
 </details>
+
+### Q177. Project a Secret and a ConfigMap into one directory.
+<details><summary>Answer</summary>
+
+```bash
+volumes: [{name: all, projected: {sources: [{secret: {name: s}}, {configMap: {name: c}}]}}]
+```
+</details>
