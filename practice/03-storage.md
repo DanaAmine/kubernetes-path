@@ -215,3 +215,11 @@ subPath is bind-mounted once. Only whole-volume mounts are refreshed by the kube
 volumes: [{name: all, projected: {sources: [{secret: {name: s}}, {configMap: {name: c}}]}}]
 ```
 </details>
+
+### Q178. Mount a Secret with file mode 0400.
+<details><summary>Answer</summary>
+
+```bash
+secret: {secretName: s, defaultMode: 0400}
+```
+</details>
