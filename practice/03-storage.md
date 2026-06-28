@@ -223,3 +223,11 @@ volumes: [{name: all, projected: {sources: [{secret: {name: s}}, {configMap: {na
 secret: {secretName: s, defaultMode: 0400}
 ```
 </details>
+
+### Q179. Mount the pod's labels as a file (downward API).
+<details><summary>Answer</summary>
+
+```bash
+volumes: [{name: info, downwardAPI: {items: [{path: labels, fieldRef: {fieldPath: metadata.labels}}]}}]
+```
+</details>
