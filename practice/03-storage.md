@@ -231,3 +231,11 @@ secret: {secretName: s, defaultMode: 0400}
 volumes: [{name: info, downwardAPI: {items: [{path: labels, fieldRef: {fieldPath: metadata.labels}}]}}]
 ```
 </details>
+
+### Q180. Expose the container's memory limit as env var MEM.
+<details><summary>Answer</summary>
+
+```bash
+env: [{name: MEM, valueFrom: {resourceFieldRef: {resource: limits.memory}}}]
+```
+</details>
