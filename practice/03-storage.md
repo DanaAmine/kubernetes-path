@@ -239,3 +239,11 @@ volumes: [{name: info, downwardAPI: {items: [{path: labels, fieldRef: {fieldPath
 env: [{name: MEM, valueFrom: {resourceFieldRef: {resource: limits.memory}}}]
 ```
 </details>
+
+### Q181. Find which pod uses PVC `c1`.
+<details><summary>Answer</summary>
+
+```bash
+k get po -o json | jq -r '.items[] | select(.spec.volumes[]?.persistentVolumeClaim.claimName=="c1") | .metadata.name'
+```
+</details>
