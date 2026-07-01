@@ -247,3 +247,11 @@ env: [{name: MEM, valueFrom: {resourceFieldRef: {resource: limits.memory}}}]
 k get po -o json | jq -r '.items[] | select(.spec.volumes[]?.persistentVolumeClaim.claimName=="c1") | .metadata.name'
 ```
 </details>
+
+### Q182. Why is PVC `c1` stuck Terminating?
+<details><summary>Answer</summary>
+
+```bash
+The kubernetes.io/pvc-protection finalizer: a pod still uses it.
+```
+</details>
