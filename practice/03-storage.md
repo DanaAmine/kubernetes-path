@@ -255,3 +255,11 @@ k get po -o json | jq -r '.items[] | select(.spec.volumes[]?.persistentVolumeCla
 The kubernetes.io/pvc-protection finalizer: a pod still uses it.
 ```
 </details>
+
+### Q183. Create a VolumeSnapshot of PVC `c1`.
+<details><summary>Answer</summary>
+
+```bash
+{apiVersion: snapshot.storage.k8s.io/v1, kind: VolumeSnapshot, metadata: {name: snap1}, spec: {volumeSnapshotClassName: csi-snap, source: {persistentVolumeClaimName: c1}}}
+```
+</details>
