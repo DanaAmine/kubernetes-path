@@ -263,3 +263,11 @@ The kubernetes.io/pvc-protection finalizer: a pod still uses it.
 {apiVersion: snapshot.storage.k8s.io/v1, kind: VolumeSnapshot, metadata: {name: snap1}, spec: {volumeSnapshotClassName: csi-snap, source: {persistentVolumeClaimName: c1}}}
 ```
 </details>
+
+### Q184. Restore a new PVC from VolumeSnapshot `snap1`.
+<details><summary>Answer</summary>
+
+```bash
+PVC spec: {dataSource: {name: snap1, kind: VolumeSnapshot, apiGroup: snapshot.storage.k8s.io}}
+```
+</details>
