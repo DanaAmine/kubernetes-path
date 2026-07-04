@@ -271,3 +271,11 @@ The kubernetes.io/pvc-protection finalizer: a pod still uses it.
 PVC spec: {dataSource: {name: snap1, kind: VolumeSnapshot, apiGroup: snapshot.storage.k8s.io}}
 ```
 </details>
+
+### Q185. Clone PVC `c1` into a new PVC.
+<details><summary>Answer</summary>
+
+```bash
+PVC spec: {dataSource: {name: c1, kind: PersistentVolumeClaim}}
+```
+</details>
