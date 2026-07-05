@@ -279,3 +279,11 @@ PVC spec: {dataSource: {name: snap1, kind: VolumeSnapshot, apiGroup: snapshot.st
 PVC spec: {dataSource: {name: c1, kind: PersistentVolumeClaim}}
 ```
 </details>
+
+### Q186. Create a local PV pinned to node `w1`.
+<details><summary>Answer</summary>
+
+```bash
+spec: {local: {path: /mnt/disk1}, nodeAffinity: {required: {nodeSelectorTerms: [{matchExpressions: [{key: kubernetes.io/hostname, operator: In, values: [w1]}]}]}}}
+```
+</details>
