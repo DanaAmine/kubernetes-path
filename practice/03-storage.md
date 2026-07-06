@@ -287,3 +287,11 @@ PVC spec: {dataSource: {name: c1, kind: PersistentVolumeClaim}}
 spec: {local: {path: /mnt/disk1}, nodeAffinity: {required: {nodeSelectorTerms: [{matchExpressions: [{key: kubernetes.io/hostname, operator: In, values: [w1]}]}]}}}
 ```
 </details>
+
+### Q187. Show the actual capacity of PVC `c1`.
+<details><summary>Answer</summary>
+
+```bash
+k get pvc c1 -o jsonpath='{.status.capacity.storage}'
+```
+</details>
