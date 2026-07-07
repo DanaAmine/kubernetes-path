@@ -295,3 +295,11 @@ spec: {local: {path: /mnt/disk1}, nodeAffinity: {required: {nodeSelectorTerms: [
 k get pvc c1 -o jsonpath='{.status.capacity.storage}'
 ```
 </details>
+
+### Q188. Write the PVs claimed from namespace `dev` to /tmp/pvs.txt.
+<details><summary>Answer</summary>
+
+```bash
+k get pv -o jsonpath='{range .items[?(@.spec.claimRef.namespace=="dev")]}{.metadata.name}{"\n"}{end}' > /tmp/pvs.txt
+```
+</details>
