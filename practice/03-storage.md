@@ -303,3 +303,11 @@ k get pvc c1 -o jsonpath='{.status.capacity.storage}'
 k get pv -o jsonpath='{range .items[?(@.spec.claimRef.namespace=="dev")]}{.metadata.name}{"\n"}{end}' > /tmp/pvs.txt
 ```
 </details>
+
+### Q189. Use a raw block volume.
+<details><summary>Answer</summary>
+
+```bash
+PVC: volumeMode: Block   # pod: volumeDevices: [{name: d, devicePath: /dev/xvda}]
+```
+</details>
