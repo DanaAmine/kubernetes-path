@@ -311,3 +311,11 @@ k get pv -o jsonpath='{range .items[?(@.spec.claimRef.namespace=="dev")]}{.metad
 PVC: volumeMode: Block   # pod: volumeDevices: [{name: d, devicePath: /dev/xvda}]
 ```
 </details>
+
+### Q190. Check disk usage of a volume inside a pod.
+<details><summary>Answer</summary>
+
+```bash
+k exec web -- df -h /data
+```
+</details>
