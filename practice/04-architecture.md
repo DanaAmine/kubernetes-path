@@ -7,3 +7,11 @@
 k config get-contexts
 ```
 </details>
+
+### Q192. Switch to context `prod`.
+<details><summary>Answer</summary>
+
+```bash
+k config use-context prod
+```
+</details>
