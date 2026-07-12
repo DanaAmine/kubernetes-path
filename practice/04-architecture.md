@@ -15,3 +15,11 @@ k config get-contexts
 k config use-context prod
 ```
 </details>
+
+### Q193. Set the default namespace of the current context to `dev`.
+<details><summary>Answer</summary>
+
+```bash
+k config set-context --current --namespace=dev
+```
+</details>
