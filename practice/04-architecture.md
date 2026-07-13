@@ -23,3 +23,11 @@ k config use-context prod
 k config set-context --current --namespace=dev
 ```
 </details>
+
+### Q194. Use another kubeconfig file for one command.
+<details><summary>Answer</summary>
+
+```bash
+k --kubeconfig=/root/other.conf get nodes
+```
+</details>
