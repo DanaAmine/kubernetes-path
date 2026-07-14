@@ -31,3 +31,11 @@ k config set-context --current --namespace=dev
 k --kubeconfig=/root/other.conf get nodes
 ```
 </details>
+
+### Q195. Show the current context.
+<details><summary>Answer</summary>
+
+```bash
+k config current-context
+```
+</details>
