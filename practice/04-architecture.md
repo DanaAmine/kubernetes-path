@@ -39,3 +39,11 @@ k --kubeconfig=/root/other.conf get nodes
 k config current-context
 ```
 </details>
+
+### Q196. Print the API server URL of the current context.
+<details><summary>Answer</summary>
+
+```bash
+k config view --minify -o jsonpath='{.clusters[0].cluster.server}'
+```
+</details>
