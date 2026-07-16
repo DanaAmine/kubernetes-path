@@ -47,3 +47,11 @@ k config current-context
 k config view --minify -o jsonpath='{.clusters[0].cluster.server}'
 ```
 </details>
+
+### Q197. List all API resources with short names.
+<details><summary>Answer</summary>
+
+```bash
+k api-resources
+```
+</details>
