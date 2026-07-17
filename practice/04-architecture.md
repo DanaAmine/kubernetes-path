@@ -55,3 +55,11 @@ k config view --minify -o jsonpath='{.clusters[0].cluster.server}'
 k api-resources
 ```
 </details>
+
+### Q198. List only namespaced resources.
+<details><summary>Answer</summary>
+
+```bash
+k api-resources --namespaced=true
+```
+</details>
