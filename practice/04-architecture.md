@@ -63,3 +63,11 @@ k api-resources
 k api-resources --namespaced=true
 ```
 </details>
+
+### Q199. List the served API versions.
+<details><summary>Answer</summary>
+
+```bash
+k api-versions
+```
+</details>
