@@ -71,3 +71,11 @@ k api-resources --namespaced=true
 k api-versions
 ```
 </details>
+
+### Q200. Create Role `cm-editor` (get, list, update configmaps) in `dev`.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create role cm-editor --verb=get,list,update --resource=configmaps
+```
+</details>
