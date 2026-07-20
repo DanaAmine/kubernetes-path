@@ -79,3 +79,11 @@ k api-versions
 k -n dev create role cm-editor --verb=get,list,update --resource=configmaps
 ```
 </details>
+
+### Q201. Bind Role `cm-editor` to user `bob`.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create rolebinding bob-cm --role=cm-editor --user=bob
+```
+</details>
