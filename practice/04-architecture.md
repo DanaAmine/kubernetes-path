@@ -87,3 +87,11 @@ k -n dev create role cm-editor --verb=get,list,update --resource=configmaps
 k -n dev create rolebinding bob-cm --role=cm-editor --user=bob
 ```
 </details>
+
+### Q202. Give group `devs` the ClusterRole `view`, only in namespace `dev`.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create rolebinding devs-view --clusterrole=view --group=devs
+```
+</details>
