@@ -95,3 +95,11 @@ k -n dev create rolebinding bob-cm --role=cm-editor --user=bob
 k -n dev create rolebinding devs-view --clusterrole=view --group=devs
 ```
 </details>
+
+### Q203. Make user `ops` cluster-admin.
+<details><summary>Answer</summary>
+
+```bash
+k create clusterrolebinding ops-admin --clusterrole=cluster-admin --user=ops
+```
+</details>
