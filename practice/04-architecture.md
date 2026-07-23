@@ -103,3 +103,11 @@ k -n dev create rolebinding devs-view --clusterrole=view --group=devs
 k create clusterrolebinding ops-admin --clusterrole=cluster-admin --user=ops
 ```
 </details>
+
+### Q204. Can `bob` update configmaps in `dev`?
+<details><summary>Answer</summary>
+
+```bash
+k auth can-i update cm -n dev --as=bob
+```
+</details>
