@@ -111,3 +111,11 @@ k create clusterrolebinding ops-admin --clusterrole=cluster-admin --user=ops
 k auth can-i update cm -n dev --as=bob
 ```
 </details>
+
+### Q205. List everything `bob` can do in `dev`.
+<details><summary>Answer</summary>
+
+```bash
+k auth can-i --list -n dev --as=bob
+```
+</details>
