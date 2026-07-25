@@ -119,3 +119,11 @@ k auth can-i update cm -n dev --as=bob
 k auth can-i --list -n dev --as=bob
 ```
 </details>
+
+### Q206. Allow `get` on the single configmap `app` only.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create role one-cm --verb=get --resource=configmaps --resource-name=app
+```
+</details>
