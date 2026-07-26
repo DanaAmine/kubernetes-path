@@ -127,3 +127,11 @@ k auth can-i --list -n dev --as=bob
 k -n dev create role one-cm --verb=get --resource=configmaps --resource-name=app
 ```
 </details>
+
+### Q207. Allow `kubectl exec` into pods.
+<details><summary>Answer</summary>
+
+```bash
+rules: [{apiGroups: [""], resources: [pods/exec], verbs: [create]}]
+```
+</details>
