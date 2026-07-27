@@ -135,3 +135,11 @@ k -n dev create role one-cm --verb=get --resource=configmaps --resource-name=app
 rules: [{apiGroups: [""], resources: [pods/exec], verbs: [create]}]
 ```
 </details>
+
+### Q208. Create a ClusterRole for nodes and PVs.
+<details><summary>Answer</summary>
+
+```bash
+k create clusterrole infra --verb=get,list --resource=nodes,persistentvolumes
+```
+</details>
