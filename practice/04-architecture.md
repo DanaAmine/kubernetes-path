@@ -143,3 +143,11 @@ rules: [{apiGroups: [""], resources: [pods/exec], verbs: [create]}]
 k create clusterrole infra --verb=get,list --resource=nodes,persistentvolumes
 ```
 </details>
+
+### Q209. Find bindings that reference user `bob`.
+<details><summary>Answer</summary>
+
+```bash
+k get rolebindings,clusterrolebindings -A -o wide | grep bob
+```
+</details>
