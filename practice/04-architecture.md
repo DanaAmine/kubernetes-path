@@ -151,3 +151,11 @@ k create clusterrole infra --verb=get,list --resource=nodes,persistentvolumes
 k get rolebindings,clusterrolebindings -A -o wide | grep bob
 ```
 </details>
+
+### Q210. Create ServiceAccount `bot` in `dev`.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create sa bot
+```
+</details>
