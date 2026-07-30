@@ -159,3 +159,11 @@ k get rolebindings,clusterrolebindings -A -o wide | grep bob
 k -n dev create sa bot
 ```
 </details>
+
+### Q211. Run deployment `api` as ServiceAccount `bot`.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev set sa deploy/api bot
+```
+</details>
