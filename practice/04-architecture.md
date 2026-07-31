@@ -167,3 +167,11 @@ k -n dev create sa bot
 k -n dev set sa deploy/api bot
 ```
 </details>
+
+### Q212. Create a 1-hour token for ServiceAccount `bot`.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev create token bot --duration=1h
+```
+</details>
