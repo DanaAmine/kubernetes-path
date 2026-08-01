@@ -175,3 +175,11 @@ k -n dev set sa deploy/api bot
 k -n dev create token bot --duration=1h
 ```
 </details>
+
+### Q213. Stop the ServiceAccount token from being mounted in a pod.
+<details><summary>Answer</summary>
+
+```bash
+spec: {automountServiceAccountToken: false}
+```
+</details>
