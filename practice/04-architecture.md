@@ -183,3 +183,11 @@ k -n dev create token bot --duration=1h
 spec: {automountServiceAccountToken: false}
 ```
 </details>
+
+### Q214. Can ServiceAccount `dev:bot` list secrets?
+<details><summary>Answer</summary>
+
+```bash
+k auth can-i list secrets -n dev --as=system:serviceaccount:dev:bot
+```
+</details>
