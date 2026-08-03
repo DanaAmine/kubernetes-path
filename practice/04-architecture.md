@@ -191,3 +191,11 @@ spec: {automountServiceAccountToken: false}
 k auth can-i list secrets -n dev --as=system:serviceaccount:dev:bot
 ```
 </details>
+
+### Q215. Build an aggregated ClusterRole from labelled roles.
+<details><summary>Answer</summary>
+
+```bash
+aggregationRule: {clusterRoleSelectors: [{matchLabels: {rbac.example.com/aggregate: "true"}}]}
+```
+</details>
