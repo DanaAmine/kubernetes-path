@@ -199,3 +199,11 @@ k auth can-i list secrets -n dev --as=system:serviceaccount:dev:bot
 aggregationRule: {clusterRoleSelectors: [{matchLabels: {rbac.example.com/aggregate: "true"}}]}
 ```
 </details>
+
+### Q216. Generate a key and CSR for user `jane` in group `devs`.
+<details><summary>Answer</summary>
+
+```bash
+openssl genrsa -out jane.key 2048 && openssl req -new -key jane.key -out jane.csr -subj "/CN=jane/O=devs"
+```
+</details>
