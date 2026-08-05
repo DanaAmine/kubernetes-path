@@ -207,3 +207,11 @@ aggregationRule: {clusterRoleSelectors: [{matchLabels: {rbac.example.com/aggrega
 openssl genrsa -out jane.key 2048 && openssl req -new -key jane.key -out jane.csr -subj "/CN=jane/O=devs"
 ```
 </details>
+
+### Q217. Submit jane's CSR to Kubernetes.
+<details><summary>Answer</summary>
+
+```bash
+CertificateSigningRequest: {spec: {request: <base64 jane.csr>, signerName: kubernetes.io/kube-apiserver-client, usages: [client auth]}}
+```
+</details>
