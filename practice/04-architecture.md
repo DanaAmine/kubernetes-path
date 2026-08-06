@@ -215,3 +215,11 @@ openssl genrsa -out jane.key 2048 && openssl req -new -key jane.key -out jane.cs
 CertificateSigningRequest: {spec: {request: <base64 jane.csr>, signerName: kubernetes.io/kube-apiserver-client, usages: [client auth]}}
 ```
 </details>
+
+### Q218. Approve jane's CSR and save the certificate.
+<details><summary>Answer</summary>
+
+```bash
+k certificate approve jane && k get csr jane -o jsonpath='{.status.certificate}' | base64 -d > jane.crt
+```
+</details>
