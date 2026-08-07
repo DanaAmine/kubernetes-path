@@ -223,3 +223,11 @@ CertificateSigningRequest: {spec: {request: <base64 jane.csr>, signerName: kuber
 k certificate approve jane && k get csr jane -o jsonpath='{.status.certificate}' | base64 -d > jane.crt
 ```
 </details>
+
+### Q219. Add user jane to your kubeconfig.
+<details><summary>Answer</summary>
+
+```bash
+k config set-credentials jane --client-key=jane.key --client-certificate=jane.crt --embed-certs && k config set-context jane --cluster=kubernetes --user=jane
+```
+</details>
