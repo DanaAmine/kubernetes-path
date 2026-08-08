@@ -231,3 +231,11 @@ k certificate approve jane && k get csr jane -o jsonpath='{.status.certificate}'
 k config set-credentials jane --client-key=jane.key --client-certificate=jane.crt --embed-certs && k config set-context jane --cluster=kubernetes --user=jane
 ```
 </details>
+
+### Q220. Where are the control plane static pod manifests?
+<details><summary>Answer</summary>
+
+```bash
+/etc/kubernetes/manifests/
+```
+</details>
