@@ -239,3 +239,11 @@ k config set-credentials jane --client-key=jane.key --client-certificate=jane.cr
 /etc/kubernetes/manifests/
 ```
 </details>
+
+### Q221. Where are the cluster certificates?
+<details><summary>Answer</summary>
+
+```bash
+/etc/kubernetes/pki/
+```
+</details>
