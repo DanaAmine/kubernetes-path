@@ -247,3 +247,11 @@ k config set-credentials jane --client-key=jane.key --client-certificate=jane.cr
 /etc/kubernetes/pki/
 ```
 </details>
+
+### Q222. Check certificate expiration with kubeadm.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm certs check-expiration
+```
+</details>
