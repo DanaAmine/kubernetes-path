@@ -255,3 +255,11 @@ k config set-credentials jane --client-key=jane.key --client-certificate=jane.cr
 sudo kubeadm certs check-expiration
 ```
 </details>
+
+### Q223. Renew all certificates with kubeadm.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm certs renew all   # then restart the control plane static pods
+```
+</details>
