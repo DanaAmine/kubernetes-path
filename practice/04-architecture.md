@@ -263,3 +263,11 @@ sudo kubeadm certs check-expiration
 sudo kubeadm certs renew all   # then restart the control plane static pods
 ```
 </details>
+
+### Q224. Show the SANs of the API server certificate.
+<details><summary>Answer</summary>
+
+```bash
+openssl x509 -in /etc/kubernetes/pki/apiserver.crt -noout -text | grep -A1 "Subject Alternative Name"
+```
+</details>
