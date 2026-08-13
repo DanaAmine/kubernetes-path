@@ -271,3 +271,11 @@ sudo kubeadm certs renew all   # then restart the control plane static pods
 openssl x509 -in /etc/kubernetes/pki/apiserver.crt -noout -text | grep -A1 "Subject Alternative Name"
 ```
 </details>
+
+### Q225. Show the expiry date of a certificate.
+<details><summary>Answer</summary>
+
+```bash
+openssl x509 -in /etc/kubernetes/pki/apiserver.crt -noout -enddate
+```
+</details>
