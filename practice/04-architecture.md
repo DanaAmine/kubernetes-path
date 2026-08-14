@@ -279,3 +279,11 @@ openssl x509 -in /etc/kubernetes/pki/apiserver.crt -noout -text | grep -A1 "Subj
 openssl x509 -in /etc/kubernetes/pki/apiserver.crt -noout -enddate
 ```
 </details>
+
+### Q226. Print the join command for a new worker.
+<details><summary>Answer</summary>
+
+```bash
+kubeadm token create --print-join-command
+```
+</details>
