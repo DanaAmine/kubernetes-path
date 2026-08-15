@@ -287,3 +287,11 @@ openssl x509 -in /etc/kubernetes/pki/apiserver.crt -noout -enddate
 kubeadm token create --print-join-command
 ```
 </details>
+
+### Q227. List bootstrap tokens.
+<details><summary>Answer</summary>
+
+```bash
+kubeadm token list
+```
+</details>
