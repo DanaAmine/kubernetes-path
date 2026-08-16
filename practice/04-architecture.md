@@ -295,3 +295,11 @@ kubeadm token create --print-join-command
 kubeadm token list
 ```
 </details>
+
+### Q228. Initialise a control plane with pod CIDR 10.244.0.0/16.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm init --pod-network-cidr=10.244.0.0/16
+```
+</details>
