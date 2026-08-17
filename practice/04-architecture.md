@@ -303,3 +303,11 @@ kubeadm token list
 sudo kubeadm init --pod-network-cidr=10.244.0.0/16
 ```
 </details>
+
+### Q229. Initialise an HA control plane behind a load balancer.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm init --control-plane-endpoint=lb.example.com:6443 --upload-certs
+```
+</details>
