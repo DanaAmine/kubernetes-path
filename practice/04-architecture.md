@@ -311,3 +311,11 @@ sudo kubeadm init --pod-network-cidr=10.244.0.0/16
 sudo kubeadm init --control-plane-endpoint=lb.example.com:6443 --upload-certs
 ```
 </details>
+
+### Q230. Join an extra control-plane node.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm join lb.example.com:6443 --token <t> --discovery-token-ca-cert-hash <h> --control-plane --certificate-key <k>
+```
+</details>
