@@ -319,3 +319,11 @@ sudo kubeadm init --control-plane-endpoint=lb.example.com:6443 --upload-certs
 sudo kubeadm join lb.example.com:6443 --token <t> --discovery-token-ca-cert-hash <h> --control-plane --certificate-key <k>
 ```
 </details>
+
+### Q231. Show the kubeadm cluster configuration.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system get cm kubeadm-config -o yaml
+```
+</details>
