@@ -327,3 +327,11 @@ sudo kubeadm join lb.example.com:6443 --token <t> --discovery-token-ca-cert-hash
 k -n kube-system get cm kubeadm-config -o yaml
 ```
 </details>
+
+### Q232. Which versions can the cluster upgrade to?
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm upgrade plan
+```
+</details>
