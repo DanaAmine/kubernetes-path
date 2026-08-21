@@ -335,3 +335,11 @@ k -n kube-system get cm kubeadm-config -o yaml
 sudo kubeadm upgrade plan
 ```
 </details>
+
+### Q233. Upgrade the first control-plane node to v1.32.0.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm upgrade apply v1.32.0
+```
+</details>
