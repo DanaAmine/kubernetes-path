@@ -343,3 +343,11 @@ sudo kubeadm upgrade plan
 sudo kubeadm upgrade apply v1.32.0
 ```
 </details>
+
+### Q234. Upgrade the kubelet configuration on a worker.
+<details><summary>Answer</summary>
+
+```bash
+sudo kubeadm upgrade node
+```
+</details>
