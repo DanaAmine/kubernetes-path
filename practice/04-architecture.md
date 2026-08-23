@@ -351,3 +351,11 @@ sudo kubeadm upgrade apply v1.32.0
 sudo kubeadm upgrade node
 ```
 </details>
+
+### Q235. Drain node `w1` before maintenance.
+<details><summary>Answer</summary>
+
+```bash
+k drain w1 --ignore-daemonsets --delete-emptydir-data
+```
+</details>
