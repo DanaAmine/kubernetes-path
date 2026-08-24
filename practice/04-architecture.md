@@ -359,3 +359,11 @@ sudo kubeadm upgrade node
 k drain w1 --ignore-daemonsets --delete-emptydir-data
 ```
 </details>
+
+### Q236. Mark node `w1` unschedulable without evicting pods.
+<details><summary>Answer</summary>
+
+```bash
+k cordon w1
+```
+</details>
