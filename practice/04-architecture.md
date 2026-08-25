@@ -367,3 +367,11 @@ k drain w1 --ignore-daemonsets --delete-emptydir-data
 k cordon w1
 ```
 </details>
+
+### Q237. Make node `w1` schedulable again.
+<details><summary>Answer</summary>
+
+```bash
+k uncordon w1
+```
+</details>
