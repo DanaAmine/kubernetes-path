@@ -375,3 +375,11 @@ k cordon w1
 k uncordon w1
 ```
 </details>
+
+### Q238. Stop apt from upgrading the Kubernetes packages.
+<details><summary>Answer</summary>
+
+```bash
+sudo apt-mark hold kubeadm kubelet kubectl
+```
+</details>
