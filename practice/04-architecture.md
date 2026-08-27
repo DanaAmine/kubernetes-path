@@ -383,3 +383,11 @@ k uncordon w1
 sudo apt-mark hold kubeadm kubelet kubectl
 ```
 </details>
+
+### Q239. Show the kubelet version of each node.
+<details><summary>Answer</summary>
+
+```bash
+k get nodes -o wide
+```
+</details>
