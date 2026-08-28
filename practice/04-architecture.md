@@ -391,3 +391,11 @@ sudo apt-mark hold kubeadm kubelet kubectl
 k get nodes -o wide
 ```
 </details>
+
+### Q240. Remove node `w3` from the cluster.
+<details><summary>Answer</summary>
+
+```bash
+k drain w3 --ignore-daemonsets --delete-emptydir-data && k delete node w3   # then on w3: sudo kubeadm reset
+```
+</details>
