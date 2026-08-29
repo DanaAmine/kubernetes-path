@@ -399,3 +399,11 @@ k get nodes -o wide
 k drain w3 --ignore-daemonsets --delete-emptydir-data && k delete node w3   # then on w3: sudo kubeadm reset
 ```
 </details>
+
+### Q241. Take an etcd snapshot to /opt/etcd.db.
+<details><summary>Answer</summary>
+
+```bash
+ETCDCTL_API=3 etcdctl --endpoints=https://127.0.0.1:2379 --cacert=/etc/kubernetes/pki/etcd/ca.crt --cert=/etc/kubernetes/pki/etcd/server.crt --key=/etc/kubernetes/pki/etcd/server.key snapshot save /opt/etcd.db
+```
+</details>
