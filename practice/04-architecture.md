@@ -415,3 +415,11 @@ ETCDCTL_API=3 etcdctl --endpoints=https://127.0.0.1:2379 --cacert=/etc/kubernete
 etcdutl snapshot status /opt/etcd.db -w table
 ```
 </details>
+
+### Q243. Restore an etcd snapshot to /var/lib/etcd-new.
+<details><summary>Answer</summary>
+
+```bash
+etcdutl snapshot restore /opt/etcd.db --data-dir /var/lib/etcd-new   # then point the hostPath in etcd.yaml to it
+```
+</details>
