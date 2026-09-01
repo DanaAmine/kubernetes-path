@@ -423,3 +423,11 @@ etcdutl snapshot status /opt/etcd.db -w table
 etcdutl snapshot restore /opt/etcd.db --data-dir /var/lib/etcd-new   # then point the hostPath in etcd.yaml to it
 ```
 </details>
+
+### Q244. List etcd members.
+<details><summary>Answer</summary>
+
+```bash
+ETCDCTL_API=3 etcdctl <same endpoint and cert flags> member list -w table
+```
+</details>
