@@ -431,3 +431,11 @@ etcdutl snapshot restore /opt/etcd.db --data-dir /var/lib/etcd-new   # then poin
 ETCDCTL_API=3 etcdctl <same endpoint and cert flags> member list -w table
 ```
 </details>
+
+### Q245. Check etcd health.
+<details><summary>Answer</summary>
+
+```bash
+ETCDCTL_API=3 etcdctl <same endpoint and cert flags> endpoint health
+```
+</details>
