@@ -439,3 +439,11 @@ ETCDCTL_API=3 etcdctl <same endpoint and cert flags> member list -w table
 ETCDCTL_API=3 etcdctl <same endpoint and cert flags> endpoint health
 ```
 </details>
+
+### Q246. Find the etcd data directory.
+<details><summary>Answer</summary>
+
+```bash
+grep data-dir /etc/kubernetes/manifests/etcd.yaml
+```
+</details>
