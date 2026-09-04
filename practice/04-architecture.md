@@ -447,3 +447,11 @@ ETCDCTL_API=3 etcdctl <same endpoint and cert flags> endpoint health
 grep data-dir /etc/kubernetes/manifests/etcd.yaml
 ```
 </details>
+
+### Q247. Check whether a Secret is encrypted at rest in etcd.
+<details><summary>Answer</summary>
+
+```bash
+ETCDCTL_API=3 etcdctl <flags> get /registry/secrets/default/mysecret | hexdump -C   # plain text = not encrypted
+```
+</details>
