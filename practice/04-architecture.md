@@ -455,3 +455,11 @@ grep data-dir /etc/kubernetes/manifests/etcd.yaml
 ETCDCTL_API=3 etcdctl <flags> get /registry/secrets/default/mysecret | hexdump -C   # plain text = not encrypted
 ```
 </details>
+
+### Q248. Enable encryption at rest for Secrets.
+<details><summary>Answer</summary>
+
+```bash
+EncryptionConfiguration with aescbc -> --encryption-provider-config on kube-apiserver -> k get secrets -A -o json | k replace -f -
+```
+</details>
