@@ -463,3 +463,11 @@ ETCDCTL_API=3 etcdctl <flags> get /registry/secrets/default/mysecret | hexdump -
 EncryptionConfiguration with aescbc -> --encryption-provider-config on kube-apiserver -> k get secrets -A -o json | k replace -f -
 ```
 </details>
+
+### Q249. Enable admission plugins on the API server.
+<details><summary>Answer</summary>
+
+```bash
+edit /etc/kubernetes/manifests/kube-apiserver.yaml: --enable-admission-plugins=NodeRestriction,LimitRanger
+```
+</details>
