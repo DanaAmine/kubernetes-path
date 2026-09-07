@@ -471,3 +471,11 @@ EncryptionConfiguration with aescbc -> --encryption-provider-config on kube-apis
 edit /etc/kubernetes/manifests/kube-apiserver.yaml: --enable-admission-plugins=NodeRestriction,LimitRanger
 ```
 </details>
+
+### Q250. Which admission plugins are enabled?
+<details><summary>Answer</summary>
+
+```bash
+grep enable-admission-plugins /etc/kubernetes/manifests/kube-apiserver.yaml
+```
+</details>
