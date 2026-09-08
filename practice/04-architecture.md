@@ -479,3 +479,11 @@ edit /etc/kubernetes/manifests/kube-apiserver.yaml: --enable-admission-plugins=N
 grep enable-admission-plugins /etc/kubernetes/manifests/kube-apiserver.yaml
 ```
 </details>
+
+### Q251. Which authorization modes does the cluster use?
+<details><summary>Answer</summary>
+
+```bash
+grep authorization-mode /etc/kubernetes/manifests/kube-apiserver.yaml
+```
+</details>
