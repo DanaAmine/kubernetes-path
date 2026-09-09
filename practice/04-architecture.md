@@ -487,3 +487,11 @@ grep enable-admission-plugins /etc/kubernetes/manifests/kube-apiserver.yaml
 grep authorization-mode /etc/kubernetes/manifests/kube-apiserver.yaml
 ```
 </details>
+
+### Q252. Where is the kubelet config file?
+<details><summary>Answer</summary>
+
+```bash
+systemctl cat kubelet | grep -i config   # usually /var/lib/kubelet/config.yaml
+```
+</details>
