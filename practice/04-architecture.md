@@ -495,3 +495,11 @@ grep authorization-mode /etc/kubernetes/manifests/kube-apiserver.yaml
 systemctl cat kubelet | grep -i config   # usually /var/lib/kubelet/config.yaml
 ```
 </details>
+
+### Q253. Which container runtime do the nodes use?
+<details><summary>Answer</summary>
+
+```bash
+k get nodes -o wide   # CONTAINER-RUNTIME column
+```
+</details>
