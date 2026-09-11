@@ -503,3 +503,11 @@ systemctl cat kubelet | grep -i config   # usually /var/lib/kubelet/config.yaml
 k get nodes -o wide   # CONTAINER-RUNTIME column
 ```
 </details>
+
+### Q254. List all containers on a node.
+<details><summary>Answer</summary>
+
+```bash
+sudo crictl ps -a
+```
+</details>
