@@ -511,3 +511,11 @@ k get nodes -o wide   # CONTAINER-RUNTIME column
 sudo crictl ps -a
 ```
 </details>
+
+### Q255. List images on a node.
+<details><summary>Answer</summary>
+
+```bash
+sudo crictl images
+```
+</details>
