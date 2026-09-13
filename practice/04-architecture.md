@@ -519,3 +519,11 @@ sudo crictl ps -a
 sudo crictl images
 ```
 </details>
+
+### Q256. Pull an image directly on a node.
+<details><summary>Answer</summary>
+
+```bash
+sudo crictl pull nginx:1.27
+```
+</details>
