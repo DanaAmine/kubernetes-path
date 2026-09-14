@@ -527,3 +527,11 @@ sudo crictl images
 sudo crictl pull nginx:1.27
 ```
 </details>
+
+### Q257. What do CRI, CNI and CSI stand for?
+<details><summary>Answer</summary>
+
+```bash
+Container Runtime Interface, Container Network Interface, Container Storage Interface.
+```
+</details>
