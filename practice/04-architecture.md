@@ -535,3 +535,11 @@ sudo crictl pull nginx:1.27
 Container Runtime Interface, Container Network Interface, Container Storage Interface.
 ```
 </details>
+
+### Q258. Add the bitnami Helm repository.
+<details><summary>Answer</summary>
+
+```bash
+helm repo add bitnami https://charts.bitnami.com/bitnami && helm repo update
+```
+</details>
