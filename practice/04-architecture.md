@@ -543,3 +543,11 @@ Container Runtime Interface, Container Network Interface, Container Storage Inte
 helm repo add bitnami https://charts.bitnami.com/bitnami && helm repo update
 ```
 </details>
+
+### Q259. List available versions of a chart.
+<details><summary>Answer</summary>
+
+```bash
+helm search repo bitnami/nginx --versions | head
+```
+</details>
