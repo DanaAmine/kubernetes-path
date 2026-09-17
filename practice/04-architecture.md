@@ -551,3 +551,11 @@ helm repo add bitnami https://charts.bitnami.com/bitnami && helm repo update
 helm search repo bitnami/nginx --versions | head
 ```
 </details>
+
+### Q260. Install a specific chart version in a new namespace.
+<details><summary>Answer</summary>
+
+```bash
+helm install web bitnami/nginx --version 18.2.0 -n web --create-namespace
+```
+</details>
