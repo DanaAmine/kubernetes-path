@@ -559,3 +559,11 @@ helm search repo bitnami/nginx --versions | head
 helm install web bitnami/nginx --version 18.2.0 -n web --create-namespace
 ```
 </details>
+
+### Q261. Save a chart's default values to a file.
+<details><summary>Answer</summary>
+
+```bash
+helm show values bitnami/nginx > values.yaml
+```
+</details>
