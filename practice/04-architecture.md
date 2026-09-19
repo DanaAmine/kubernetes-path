@@ -567,3 +567,11 @@ helm install web bitnami/nginx --version 18.2.0 -n web --create-namespace
 helm show values bitnami/nginx > values.yaml
 ```
 </details>
+
+### Q262. List Helm releases in all namespaces.
+<details><summary>Answer</summary>
+
+```bash
+helm ls -A
+```
+</details>
