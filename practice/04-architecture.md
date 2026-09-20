@@ -575,3 +575,11 @@ helm show values bitnami/nginx > values.yaml
 helm ls -A
 ```
 </details>
+
+### Q263. Upgrade release `web`, installing it if missing.
+<details><summary>Answer</summary>
+
+```bash
+helm upgrade --install web bitnami/nginx -n web
+```
+</details>
