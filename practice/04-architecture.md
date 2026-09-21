@@ -583,3 +583,11 @@ helm ls -A
 helm upgrade --install web bitnami/nginx -n web
 ```
 </details>
+
+### Q264. Roll back release `web` to revision 1.
+<details><summary>Answer</summary>
+
+```bash
+helm rollback web 1 -n web
+```
+</details>
