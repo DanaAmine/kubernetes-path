@@ -591,3 +591,11 @@ helm upgrade --install web bitnami/nginx -n web
 helm rollback web 1 -n web
 ```
 </details>
+
+### Q265. Show the manifests Helm deployed for `web`.
+<details><summary>Answer</summary>
+
+```bash
+helm get manifest web -n web
+```
+</details>
