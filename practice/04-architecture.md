@@ -599,3 +599,11 @@ helm rollback web 1 -n web
 helm get manifest web -n web
 ```
 </details>
+
+### Q266. Install a chart from a local directory.
+<details><summary>Answer</summary>
+
+```bash
+helm install mychart ./mychart
+```
+</details>
