@@ -607,3 +607,11 @@ helm get manifest web -n web
 helm install mychart ./mychart
 ```
 </details>
+
+### Q267. Download and unpack a chart.
+<details><summary>Answer</summary>
+
+```bash
+helm pull bitnami/nginx --untar
+```
+</details>
