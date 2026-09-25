@@ -615,3 +615,11 @@ helm install mychart ./mychart
 helm pull bitnami/nginx --untar
 ```
 </details>
+
+### Q268. Render a Kustomize overlay without applying it.
+<details><summary>Answer</summary>
+
+```bash
+k kustomize overlays/prod
+```
+</details>
