@@ -623,3 +623,11 @@ helm pull bitnami/nginx --untar
 k kustomize overlays/prod
 ```
 </details>
+
+### Q269. Apply a Kustomize directory.
+<details><summary>Answer</summary>
+
+```bash
+k apply -k overlays/prod
+```
+</details>
