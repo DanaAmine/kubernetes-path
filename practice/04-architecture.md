@@ -631,3 +631,11 @@ k kustomize overlays/prod
 k apply -k overlays/prod
 ```
 </details>
+
+### Q270. Set an image tag with the kustomize CLI.
+<details><summary>Answer</summary>
+
+```bash
+cd overlays/prod && kustomize edit set image nginx=nginx:1.27
+```
+</details>
