@@ -639,3 +639,11 @@ k apply -k overlays/prod
 cd overlays/prod && kustomize edit set image nginx=nginx:1.27
 ```
 </details>
+
+### Q271. Add a common label with Kustomize.
+<details><summary>Answer</summary>
+
+```bash
+labels: [{pairs: {team: core}, includeSelectors: false}]
+```
+</details>
