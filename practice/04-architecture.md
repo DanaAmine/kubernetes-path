@@ -647,3 +647,11 @@ cd overlays/prod && kustomize edit set image nginx=nginx:1.27
 labels: [{pairs: {team: core}, includeSelectors: false}]
 ```
 </details>
+
+### Q272. Change replicas in a Kustomize overlay.
+<details><summary>Answer</summary>
+
+```bash
+replicas: [{name: shop, count: 3}]
+```
+</details>
