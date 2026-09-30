@@ -655,3 +655,11 @@ labels: [{pairs: {team: core}, includeSelectors: false}]
 replicas: [{name: shop, count: 3}]
 ```
 </details>
+
+### Q273. Generate a Secret with Kustomize.
+<details><summary>Answer</summary>
+
+```bash
+secretGenerator: [{name: creds, literals: [password=s3cret]}]
+```
+</details>
