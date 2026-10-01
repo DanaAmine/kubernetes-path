@@ -663,3 +663,11 @@ replicas: [{name: shop, count: 3}]
 secretGenerator: [{name: creds, literals: [password=s3cret]}]
 ```
 </details>
+
+### Q274. List all CRDs.
+<details><summary>Answer</summary>
+
+```bash
+k get crd
+```
+</details>
