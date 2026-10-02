@@ -671,3 +671,11 @@ secretGenerator: [{name: creds, literals: [password=s3cret]}]
 k get crd
 ```
 </details>
+
+### Q275. Show the schema of a custom resource.
+<details><summary>Answer</summary>
+
+```bash
+k explain <kind>.spec
+```
+</details>
