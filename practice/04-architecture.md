@@ -679,3 +679,11 @@ k get crd
 k explain <kind>.spec
 ```
 </details>
+
+### Q276. What happens to custom objects when their CRD is deleted?
+<details><summary>Answer</summary>
+
+```bash
+They are all deleted with it.
+```
+</details>
