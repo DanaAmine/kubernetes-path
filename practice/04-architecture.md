@@ -687,3 +687,11 @@ k explain <kind>.spec
 They are all deleted with it.
 ```
 </details>
+
+### Q277. Find the operator that manages a CRD.
+<details><summary>Answer</summary>
+
+```bash
+k get deploy -A | grep -i <group-or-name>   # check its logs and RBAC
+```
+</details>
