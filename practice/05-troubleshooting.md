@@ -7,3 +7,11 @@
 k describe po <pod> | tail   # events: Insufficient cpu, taints, unbound PVC, nodeSelector
 ```
 </details>
+
+### Q279. A pod is in ImagePullBackOff. Find the cause.
+<details><summary>Answer</summary>
+
+```bash
+k describe po <pod> | grep -A3 Failed
+```
+</details>
