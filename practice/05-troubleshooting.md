@@ -15,3 +15,11 @@ k describe po <pod> | tail   # events: Insufficient cpu, taints, unbound PVC, no
 k describe po <pod> | grep -A3 Failed
 ```
 </details>
+
+### Q280. A pod is in CrashLoopBackOff. Why did it crash?
+<details><summary>Answer</summary>
+
+```bash
+k logs <pod> --previous
+```
+</details>
