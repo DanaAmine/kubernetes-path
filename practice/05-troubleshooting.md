@@ -23,3 +23,11 @@ k describe po <pod> | grep -A3 Failed
 k logs <pod> --previous
 ```
 </details>
+
+### Q281. CreateContainerConfigError: usual cause?
+<details><summary>Answer</summary>
+
+```bash
+A ConfigMap, Secret or key referenced by the pod does not exist.
+```
+</details>
