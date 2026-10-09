@@ -31,3 +31,11 @@ k logs <pod> --previous
 A ConfigMap, Secret or key referenced by the pod does not exist.
 ```
 </details>
+
+### Q282. Confirm that a container was OOMKilled.
+<details><summary>Answer</summary>
+
+```bash
+k get po <pod> -o jsonpath='{.status.containerStatuses[0].lastState.terminated.reason}'
+```
+</details>
