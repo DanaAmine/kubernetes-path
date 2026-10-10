@@ -39,3 +39,11 @@ A ConfigMap, Secret or key referenced by the pod does not exist.
 k get po <pod> -o jsonpath='{.status.containerStatuses[0].lastState.terminated.reason}'
 ```
 </details>
+
+### Q283. A pod is stuck Terminating. Force delete it.
+<details><summary>Answer</summary>
+
+```bash
+k delete po <pod> --force --grace-period=0
+```
+</details>
