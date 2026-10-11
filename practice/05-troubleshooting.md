@@ -47,3 +47,11 @@ k get po <pod> -o jsonpath='{.status.containerStatuses[0].lastState.terminated.r
 k delete po <pod> --force --grace-period=0
 ```
 </details>
+
+### Q284. A pod is stuck Terminating on a finalizer.
+<details><summary>Answer</summary>
+
+```bash
+k patch po <pod> -p '{"metadata":{"finalizers":null}}'
+```
+</details>
