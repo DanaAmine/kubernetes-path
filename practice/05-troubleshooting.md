@@ -55,3 +55,11 @@ k delete po <pod> --force --grace-period=0
 k patch po <pod> -p '{"metadata":{"finalizers":null}}'
 ```
 </details>
+
+### Q285. A container exits with code 127.
+<details><summary>Answer</summary>
+
+```bash
+Command not found in the image: check command and args.
+```
+</details>
