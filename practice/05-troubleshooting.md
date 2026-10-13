@@ -63,3 +63,11 @@ k patch po <pod> -p '{"metadata":{"finalizers":null}}'
 Command not found in the image: check command and args.
 ```
 </details>
+
+### Q286. What does exit code 137 mean?
+<details><summary>Answer</summary>
+
+```bash
+SIGKILL: OOMKilled, or killed after the grace period.
+```
+</details>
