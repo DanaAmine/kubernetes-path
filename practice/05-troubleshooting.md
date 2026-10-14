@@ -71,3 +71,11 @@ Command not found in the image: check command and args.
 SIGKILL: OOMKilled, or killed after the grace period.
 ```
 </details>
+
+### Q287. What does exit code 143 mean?
+<details><summary>Answer</summary>
+
+```bash
+SIGTERM: the container was asked to stop.
+```
+</details>
