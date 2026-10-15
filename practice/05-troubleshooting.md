@@ -79,3 +79,11 @@ SIGKILL: OOMKilled, or killed after the grace period.
 SIGTERM: the container was asked to stop.
 ```
 </details>
+
+### Q288. Get events in a namespace sorted by time.
+<details><summary>Answer</summary>
+
+```bash
+k get events --sort-by=.lastTimestamp
+```
+</details>
