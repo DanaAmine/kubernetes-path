@@ -87,3 +87,11 @@ SIGTERM: the container was asked to stop.
 k get events --sort-by=.lastTimestamp
 ```
 </details>
+
+### Q289. Get only Warning events in all namespaces.
+<details><summary>Answer</summary>
+
+```bash
+k get events -A --field-selector type=Warning
+```
+</details>
