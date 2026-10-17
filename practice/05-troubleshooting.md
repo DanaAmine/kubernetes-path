@@ -95,3 +95,11 @@ k get events --sort-by=.lastTimestamp
 k get events -A --field-selector type=Warning
 ```
 </details>
+
+### Q290. Get the events of one pod.
+<details><summary>Answer</summary>
+
+```bash
+k get events --field-selector involvedObject.name=<pod>
+```
+</details>
