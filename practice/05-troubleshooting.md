@@ -103,3 +103,11 @@ k get events -A --field-selector type=Warning
 k get events --field-selector involvedObject.name=<pod>
 ```
 </details>
+
+### Q291. Show the last state of each container in a pod.
+<details><summary>Answer</summary>
+
+```bash
+k get po <pod> -o jsonpath='{range .status.containerStatuses[*]}{.name}{" "}{.lastState}{"\n"}{end}'
+```
+</details>
