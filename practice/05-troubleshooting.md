@@ -111,3 +111,11 @@ k get events --field-selector involvedObject.name=<pod>
 k get po <pod> -o jsonpath='{range .status.containerStatuses[*]}{.name}{" "}{.lastState}{"\n"}{end}'
 ```
 </details>
+
+### Q292. List pods that are not Running in all namespaces.
+<details><summary>Answer</summary>
+
+```bash
+k get po -A --field-selector=status.phase!=Running
+```
+</details>
