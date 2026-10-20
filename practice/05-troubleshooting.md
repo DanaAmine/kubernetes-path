@@ -119,3 +119,11 @@ k get po <pod> -o jsonpath='{range .status.containerStatuses[*]}{.name}{" "}{.la
 k get po -A --field-selector=status.phase!=Running
 ```
 </details>
+
+### Q293. List pods sorted by restart count.
+<details><summary>Answer</summary>
+
+```bash
+k get po -A --sort-by='.status.containerStatuses[0].restartCount'
+```
+</details>
