@@ -127,3 +127,11 @@ k get po -A --field-selector=status.phase!=Running
 k get po -A --sort-by='.status.containerStatuses[0].restartCount'
 ```
 </details>
+
+### Q294. Get the logs of every container of deployment `api`.
+<details><summary>Answer</summary>
+
+```bash
+k logs deploy/api --all-containers --prefix
+```
+</details>
