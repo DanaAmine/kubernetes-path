@@ -135,3 +135,11 @@ k get po -A --sort-by='.status.containerStatuses[0].restartCount'
 k logs deploy/api --all-containers --prefix
 ```
 </details>
+
+### Q295. Get the last 20 log lines of pods with label app=api.
+<details><summary>Answer</summary>
+
+```bash
+k logs -l app=api --tail=20
+```
+</details>
