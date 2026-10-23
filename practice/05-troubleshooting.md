@@ -143,3 +143,11 @@ k logs deploy/api --all-containers --prefix
 k logs -l app=api --tail=20
 ```
 </details>
+
+### Q296. Get the logs of an init container.
+<details><summary>Answer</summary>
+
+```bash
+k logs <pod> -c <init-container>
+```
+</details>
