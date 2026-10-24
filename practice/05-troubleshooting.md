@@ -151,3 +151,11 @@ k logs -l app=api --tail=20
 k logs <pod> -c <init-container>
 ```
 </details>
+
+### Q297. Debug a distroless pod with an ephemeral container.
+<details><summary>Answer</summary>
+
+```bash
+k debug -it <pod> --image=busybox:1.36 --target=<container>
+```
+</details>
