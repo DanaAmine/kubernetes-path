@@ -159,3 +159,11 @@ k logs <pod> -c <init-container>
 k debug -it <pod> --image=busybox:1.36 --target=<container>
 ```
 </details>
+
+### Q298. Copy a pod with a shell for debugging.
+<details><summary>Answer</summary>
+
+```bash
+k debug <pod> -it --copy-to=dbg --container=app -- sh
+```
+</details>
