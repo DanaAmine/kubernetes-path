@@ -167,3 +167,11 @@ k debug -it <pod> --image=busybox:1.36 --target=<container>
 k debug <pod> -it --copy-to=dbg --container=app -- sh
 ```
 </details>
+
+### Q299. Get a shell on node `w1` through a debug pod.
+<details><summary>Answer</summary>
+
+```bash
+k debug node/w1 -it --image=busybox:1.36   # host filesystem at /host
+```
+</details>
