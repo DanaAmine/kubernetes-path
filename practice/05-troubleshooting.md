@@ -183,3 +183,11 @@ k debug node/w1 -it --image=busybox:1.36   # host filesystem at /host
 systemctl status kubelet && journalctl -u kubelet -n 50 --no-pager
 ```
 </details>
+
+### Q301. Start kubelet and enable it at boot.
+<details><summary>Answer</summary>
+
+```bash
+sudo systemctl enable --now kubelet
+```
+</details>
