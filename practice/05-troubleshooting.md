@@ -191,3 +191,11 @@ systemctl status kubelet && journalctl -u kubelet -n 50 --no-pager
 sudo systemctl enable --now kubelet
 ```
 </details>
+
+### Q302. Where is the kubeadm kubelet drop-in file?
+<details><summary>Answer</summary>
+
+```bash
+/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf (or /etc/systemd/system/kubelet.service.d/)
+```
+</details>
