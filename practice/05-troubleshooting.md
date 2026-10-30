@@ -199,3 +199,11 @@ sudo systemctl enable --now kubelet
 /usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf (or /etc/systemd/system/kubelet.service.d/)
 ```
 </details>
+
+### Q303. You edited the kubelet unit files. Next step?
+<details><summary>Answer</summary>
+
+```bash
+sudo systemctl daemon-reload && sudo systemctl restart kubelet
+```
+</details>
