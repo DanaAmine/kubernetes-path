@@ -207,3 +207,11 @@ sudo systemctl enable --now kubelet
 sudo systemctl daemon-reload && sudo systemctl restart kubelet
 ```
 </details>
+
+### Q304. kubelet logs show certificate errors. Check what?
+<details><summary>Answer</summary>
+
+```bash
+openssl x509 -in /var/lib/kubelet/pki/kubelet-client-current.pem -noout -enddate
+```
+</details>
