@@ -215,3 +215,11 @@ sudo systemctl daemon-reload && sudo systemctl restart kubelet
 openssl x509 -in /var/lib/kubelet/pki/kubelet-client-current.pem -noout -enddate
 ```
 </details>
+
+### Q305. Is the container runtime up?
+<details><summary>Answer</summary>
+
+```bash
+systemctl status containerd && sudo crictl info
+```
+</details>
