@@ -223,3 +223,11 @@ openssl x509 -in /var/lib/kubelet/pki/kubelet-client-current.pem -noout -enddate
 systemctl status containerd && sudo crictl info
 ```
 </details>
+
+### Q306. kubelet fails because swap is on.
+<details><summary>Answer</summary>
+
+```bash
+sudo swapoff -a   # and comment out the swap line in /etc/fstab
+```
+</details>
