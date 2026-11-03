@@ -231,3 +231,11 @@ systemctl status containerd && sudo crictl info
 sudo swapoff -a   # and comment out the swap line in /etc/fstab
 ```
 </details>
+
+### Q307. Show a node's conditions.
+<details><summary>Answer</summary>
+
+```bash
+k describe node w1 | grep -A8 Conditions
+```
+</details>
