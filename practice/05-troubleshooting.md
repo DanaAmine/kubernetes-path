@@ -239,3 +239,11 @@ sudo swapoff -a   # and comment out the swap line in /etc/fstab
 k describe node w1 | grep -A8 Conditions
 ```
 </details>
+
+### Q308. A node has DiskPressure. What to check?
+<details><summary>Answer</summary>
+
+```bash
+df -h; sudo crictl rmi --prune
+```
+</details>
