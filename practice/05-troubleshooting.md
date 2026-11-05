@@ -247,3 +247,11 @@ k describe node w1 | grep -A8 Conditions
 df -h; sudo crictl rmi --prune
 ```
 </details>
+
+### Q309. A node has MemoryPressure. Find the top consumers.
+<details><summary>Answer</summary>
+
+```bash
+k top po -A --sort-by=memory | head
+```
+</details>
