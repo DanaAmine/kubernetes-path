@@ -255,3 +255,11 @@ df -h; sudo crictl rmi --prune
 k top po -A --sort-by=memory | head
 ```
 </details>
+
+### Q310. The API server is down. How do you read its logs?
+<details><summary>Answer</summary>
+
+```bash
+sudo crictl ps -a | grep apiserver; sudo crictl logs <id>   # or /var/log/pods/kube-system_kube-apiserver-*
+```
+</details>
