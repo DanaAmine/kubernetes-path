@@ -263,3 +263,11 @@ k top po -A --sort-by=memory | head
 sudo crictl ps -a | grep apiserver; sudo crictl logs <id>   # or /var/log/pods/kube-system_kube-apiserver-*
 ```
 </details>
+
+### Q311. kubectl: connection refused on :6443.
+<details><summary>Answer</summary>
+
+```bash
+API server not running, or wrong server in ~/.kube/config: check crictl ps and the kubeconfig.
+```
+</details>
