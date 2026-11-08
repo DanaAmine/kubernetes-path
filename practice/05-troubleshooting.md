@@ -271,3 +271,11 @@ sudo crictl ps -a | grep apiserver; sudo crictl logs <id>   # or /var/log/pods/k
 API server not running, or wrong server in ~/.kube/config: check crictl ps and the kubeconfig.
 ```
 </details>
+
+### Q312. The kube-apiserver manifest has a YAML error. How do you notice?
+<details><summary>Answer</summary>
+
+```bash
+The container never appears in crictl ps. journalctl -u kubelet shows the parse error.
+```
+</details>
