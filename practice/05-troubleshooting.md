@@ -279,3 +279,11 @@ API server not running, or wrong server in ~/.kube/config: check crictl ps and t
 The container never appears in crictl ps. journalctl -u kubelet shows the parse error.
 ```
 </details>
+
+### Q313. Symptom of a stopped kube-scheduler?
+<details><summary>Answer</summary>
+
+```bash
+New pods stay Pending with no scheduling events.
+```
+</details>
