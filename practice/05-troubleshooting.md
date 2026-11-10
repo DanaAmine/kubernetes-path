@@ -287,3 +287,11 @@ The container never appears in crictl ps. journalctl -u kubelet shows the parse 
 New pods stay Pending with no scheduling events.
 ```
 </details>
+
+### Q314. Symptom of a stopped kube-controller-manager?
+<details><summary>Answer</summary>
+
+```bash
+Deployments don't create ReplicaSets or pods, and scaling does nothing.
+```
+</details>
