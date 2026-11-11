@@ -295,3 +295,11 @@ New pods stay Pending with no scheduling events.
 Deployments don't create ReplicaSets or pods, and scaling does nothing.
 ```
 </details>
+
+### Q315. Check API server readiness in detail.
+<details><summary>Answer</summary>
+
+```bash
+k get --raw='/readyz?verbose'
+```
+</details>
