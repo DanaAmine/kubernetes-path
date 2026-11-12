@@ -303,3 +303,11 @@ Deployments don't create ReplicaSets or pods, and scaling does nothing.
 k get --raw='/readyz?verbose'
 ```
 </details>
+
+### Q316. Check API server liveness in detail.
+<details><summary>Answer</summary>
+
+```bash
+k get --raw='/livez?verbose'
+```
+</details>
