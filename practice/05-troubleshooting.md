@@ -311,3 +311,11 @@ k get --raw='/readyz?verbose'
 k get --raw='/livez?verbose'
 ```
 </details>
+
+### Q317. Symptom of etcd being down?
+<details><summary>Answer</summary>
+
+```bash
+The API server fails or restarts with etcd connection errors.
+```
+</details>
