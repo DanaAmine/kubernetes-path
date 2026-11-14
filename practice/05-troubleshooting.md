@@ -319,3 +319,11 @@ k get --raw='/livez?verbose'
 The API server fails or restarts with etcd connection errors.
 ```
 </details>
+
+### Q318. Read the etcd logs on the node.
+<details><summary>Answer</summary>
+
+```bash
+sudo crictl logs $(sudo crictl ps -a --name etcd -q | head -1)
+```
+</details>
