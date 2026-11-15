@@ -327,3 +327,11 @@ The API server fails or restarts with etcd connection errors.
 sudo crictl logs $(sudo crictl ps -a --name etcd -q | head -1)
 ```
 </details>
+
+### Q319. Find which node runs a pod.
+<details><summary>Answer</summary>
+
+```bash
+k get po <pod> -o jsonpath='{.spec.nodeName}'
+```
+</details>
