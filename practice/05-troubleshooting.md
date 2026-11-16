@@ -335,3 +335,11 @@ sudo crictl logs $(sudo crictl ps -a --name etcd -q | head -1)
 k get po <pod> -o jsonpath='{.spec.nodeName}'
 ```
 </details>
+
+### Q320. List the pods on node `w1`.
+<details><summary>Answer</summary>
+
+```bash
+k get po -A --field-selector spec.nodeName=w1
+```
+</details>
