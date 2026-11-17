@@ -343,3 +343,11 @@ k get po <pod> -o jsonpath='{.spec.nodeName}'
 k get po -A --field-selector spec.nodeName=w1
 ```
 </details>
+
+### Q321. Service unreachable: check the selector and endpoints.
+<details><summary>Answer</summary>
+
+```bash
+k describe svc api | grep -E 'Selector|Endpoints'
+```
+</details>
