@@ -351,3 +351,11 @@ k get po -A --field-selector spec.nodeName=w1
 k describe svc api | grep -E 'Selector|Endpoints'
 ```
 </details>
+
+### Q322. Service has endpoints but connections are refused.
+<details><summary>Answer</summary>
+
+```bash
+targetPort does not match the port the container listens on.
+```
+</details>
