@@ -359,3 +359,11 @@ k describe svc api | grep -E 'Selector|Endpoints'
 targetPort does not match the port the container listens on.
 ```
 </details>
+
+### Q323. DNS fails inside pods: check CoreDNS.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system get po -l k8s-app=kube-dns && k -n kube-system logs -l k8s-app=kube-dns
+```
+</details>
