@@ -367,3 +367,11 @@ targetPort does not match the port the container listens on.
 k -n kube-system get po -l k8s-app=kube-dns && k -n kube-system logs -l k8s-app=kube-dns
 ```
 </details>
+
+### Q324. CoreDNS crashes with "Loop detected".
+<details><summary>Answer</summary>
+
+```bash
+It forwards to itself through the node's resolv.conf: fix the forward in the Corefile or the node's resolv.conf.
+```
+</details>
