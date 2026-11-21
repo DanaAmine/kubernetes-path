@@ -375,3 +375,11 @@ k -n kube-system get po -l k8s-app=kube-dns && k -n kube-system logs -l k8s-app=
 It forwards to itself through the node's resolv.conf: fix the forward in the Corefile or the node's resolv.conf.
 ```
 </details>
+
+### Q325. What breaks when kube-proxy stops on a node?
+<details><summary>Answer</summary>
+
+```bash
+ClusterIP and NodePort services stop working on that node.
+```
+</details>
