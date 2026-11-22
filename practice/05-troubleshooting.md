@@ -383,3 +383,11 @@ It forwards to itself through the node's resolv.conf: fix the forward in the Cor
 ClusterIP and NodePort services stop working on that node.
 ```
 </details>
+
+### Q326. Read the kube-proxy logs.
+<details><summary>Answer</summary>
+
+```bash
+k -n kube-system logs -l k8s-app=kube-proxy
+```
+</details>
