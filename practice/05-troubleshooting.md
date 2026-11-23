@@ -391,3 +391,11 @@ ClusterIP and NodePort services stop working on that node.
 k -n kube-system logs -l k8s-app=kube-proxy
 ```
 </details>
+
+### Q327. Pods cannot reach pods on other nodes.
+<details><summary>Answer</summary>
+
+```bash
+CNI problem: check CNI pods, /etc/cni/net.d and the node pod CIDRs.
+```
+</details>
