@@ -399,3 +399,11 @@ k -n kube-system logs -l k8s-app=kube-proxy
 CNI problem: check CNI pods, /etc/cni/net.d and the node pod CIDRs.
 ```
 </details>
+
+### Q328. All nodes NotReady right after kubeadm init.
+<details><summary>Answer</summary>
+
+```bash
+No CNI installed yet ("network plugin is not ready").
+```
+</details>
