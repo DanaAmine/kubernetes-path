@@ -407,3 +407,11 @@ CNI problem: check CNI pods, /etc/cni/net.d and the node pod CIDRs.
 No CNI installed yet ("network plugin is not ready").
 ```
 </details>
+
+### Q329. Traffic is blocked: which NetworkPolicy?
+<details><summary>Answer</summary>
+
+```bash
+k get netpol -n <ns> && k describe netpol -n <ns>
+```
+</details>
