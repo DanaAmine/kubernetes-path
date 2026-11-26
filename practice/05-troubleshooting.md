@@ -415,3 +415,11 @@ No CNI installed yet ("network plugin is not ready").
 k get netpol -n <ns> && k describe netpol -n <ns>
 ```
 </details>
+
+### Q330. An Ingress returns 404.
+<details><summary>Answer</summary>
+
+```bash
+Check host and path rules, ingressClassName, and the backend service name and port.
+```
+</details>
