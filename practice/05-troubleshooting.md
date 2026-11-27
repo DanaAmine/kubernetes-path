@@ -423,3 +423,11 @@ k get netpol -n <ns> && k describe netpol -n <ns>
 Check host and path rules, ingressClassName, and the backend service name and port.
 ```
 </details>
+
+### Q331. An Ingress returns 503.
+<details><summary>Answer</summary>
+
+```bash
+The backend service has no ready endpoints.
+```
+</details>
