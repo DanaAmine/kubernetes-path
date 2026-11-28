@@ -431,3 +431,11 @@ Check host and path rules, ingressClassName, and the backend service name and po
 The backend service has no ready endpoints.
 ```
 </details>
+
+### Q332. PVC Pending with WaitForFirstConsumer: is it broken?
+<details><summary>Answer</summary>
+
+```bash
+No. It binds once a pod that uses it is scheduled.
+```
+</details>
