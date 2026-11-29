@@ -439,3 +439,11 @@ The backend service has no ready endpoints.
 No. It binds once a pod that uses it is scheduled.
 ```
 </details>
+
+### Q333. A pod cannot mount its volume. Where to look?
+<details><summary>Answer</summary>
+
+```bash
+k describe po <pod>   # FailedMount / FailedAttachVolume events
+```
+</details>
