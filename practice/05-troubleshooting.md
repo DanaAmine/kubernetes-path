@@ -447,3 +447,11 @@ No. It binds once a pod that uses it is scheduled.
 k describe po <pod>   # FailedMount / FailedAttachVolume events
 ```
 </details>
+
+### Q334. A deployment is not rolling out.
+<details><summary>Answer</summary>
+
+```bash
+k rollout status deploy/api && k describe deploy api | grep -A5 Conditions
+```
+</details>
