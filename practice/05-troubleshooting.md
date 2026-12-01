@@ -455,3 +455,11 @@ k describe po <pod>   # FailedMount / FailedAttachVolume events
 k rollout status deploy/api && k describe deploy api | grep -A5 Conditions
 ```
 </details>
+
+### Q335. A deployment shows ProgressDeadlineExceeded.
+<details><summary>Answer</summary>
+
+```bash
+The new pods never became ready: k describe deploy api, then check the new ReplicaSet's pods.
+```
+</details>
