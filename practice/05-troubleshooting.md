@@ -463,3 +463,11 @@ k rollout status deploy/api && k describe deploy api | grep -A5 Conditions
 The new pods never became ready: k describe deploy api, then check the new ReplicaSet's pods.
 ```
 </details>
+
+### Q336. A ReplicaSet cannot create pods.
+<details><summary>Answer</summary>
+
+```bash
+k describe rs <rs>   # e.g. "exceeded quota" -> k describe quota
+```
+</details>
