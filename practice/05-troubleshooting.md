@@ -471,3 +471,11 @@ The new pods never became ready: k describe deploy api, then check the new Repli
 k describe rs <rs>   # e.g. "exceeded quota" -> k describe quota
 ```
 </details>
+
+### Q337. HPA shows <unknown> targets.
+<details><summary>Answer</summary>
+
+```bash
+metrics-server is missing, or the pods have no resource requests.
+```
+</details>
