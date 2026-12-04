@@ -479,3 +479,11 @@ k describe rs <rs>   # e.g. "exceeded quota" -> k describe quota
 metrics-server is missing, or the pods have no resource requests.
 ```
 </details>
+
+### Q338. kubectl top fails.
+<details><summary>Answer</summary>
+
+```bash
+metrics-server is not installed or not ready: k -n kube-system get deploy metrics-server
+```
+</details>
