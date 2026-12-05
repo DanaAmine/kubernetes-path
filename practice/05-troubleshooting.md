@@ -487,3 +487,11 @@ metrics-server is missing, or the pods have no resource requests.
 metrics-server is not installed or not ready: k -n kube-system get deploy metrics-server
 ```
 </details>
+
+### Q339. A Job never completes.
+<details><summary>Answer</summary>
+
+```bash
+k describe job <job> && k logs job/<job>
+```
+</details>
