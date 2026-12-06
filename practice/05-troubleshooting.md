@@ -495,3 +495,11 @@ metrics-server is not installed or not ready: k -n kube-system get deploy metric
 k describe job <job> && k logs job/<job>
 ```
 </details>
+
+### Q340. A CronJob creates no Jobs.
+<details><summary>Answer</summary>
+
+```bash
+Check suspend, the schedule syntax, startingDeadlineSeconds and k get events.
+```
+</details>
