@@ -503,3 +503,11 @@ k describe job <job> && k logs job/<job>
 Check suspend, the schedule syntax, startingDeadlineSeconds and k get events.
 ```
 </details>
+
+### Q341. A user gets Forbidden. Debug RBAC.
+<details><summary>Answer</summary>
+
+```bash
+k auth can-i <verb> <resource> --as=<user> -n <ns> && k get rolebinding -n <ns> -o wide
+```
+</details>
