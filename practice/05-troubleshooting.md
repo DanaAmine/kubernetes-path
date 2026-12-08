@@ -511,3 +511,11 @@ Check suspend, the schedule syntax, startingDeadlineSeconds and k get events.
 k auth can-i <verb> <resource> --as=<user> -n <ns> && k get rolebinding -n <ns> -o wide
 ```
 </details>
+
+### Q342. A ServiceAccount cannot call the API.
+<details><summary>Answer</summary>
+
+```bash
+k auth can-i --list --as=system:serviceaccount:<ns>:<sa>
+```
+</details>
