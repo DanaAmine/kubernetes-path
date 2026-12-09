@@ -519,3 +519,11 @@ k auth can-i <verb> <resource> --as=<user> -n <ns> && k get rolebinding -n <ns> 
 k auth can-i --list --as=system:serviceaccount:<ns>:<sa>
 ```
 </details>
+
+### Q343. Every create is rejected by a webhook. Find it.
+<details><summary>Answer</summary>
+
+```bash
+k get validatingwebhookconfigurations,mutatingwebhookconfigurations
+```
+</details>
