@@ -527,3 +527,11 @@ k auth can-i --list --as=system:serviceaccount:<ns>:<sa>
 k get validatingwebhookconfigurations,mutatingwebhookconfigurations
 ```
 </details>
+
+### Q344. Image pulls fail on one node only.
+<details><summary>Answer</summary>
+
+```bash
+On that node: sudo crictl pull <image>   # check DNS, proxy and registry auth there
+```
+</details>
