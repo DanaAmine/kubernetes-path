@@ -535,3 +535,11 @@ k get validatingwebhookconfigurations,mutatingwebhookconfigurations
 On that node: sudo crictl pull <image>   # check DNS, proxy and registry auth there
 ```
 </details>
+
+### Q345. Find the node using the most CPU.
+<details><summary>Answer</summary>
+
+```bash
+k top nodes --sort-by=cpu | head -2
+```
+</details>
