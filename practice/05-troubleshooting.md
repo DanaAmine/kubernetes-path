@@ -543,3 +543,11 @@ On that node: sudo crictl pull <image>   # check DNS, proxy and registry auth th
 k top nodes --sort-by=cpu | head -2
 ```
 </details>
+
+### Q346. Find the pod using the most memory in `prod`.
+<details><summary>Answer</summary>
+
+```bash
+k -n prod top po --sort-by=memory | head -2
+```
+</details>
