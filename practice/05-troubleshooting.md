@@ -551,3 +551,11 @@ k top nodes --sort-by=cpu | head -2
 k -n prod top po --sort-by=memory | head -2
 ```
 </details>
+
+### Q347. Show resource usage per container.
+<details><summary>Answer</summary>
+
+```bash
+k top po <pod> --containers
+```
+</details>
