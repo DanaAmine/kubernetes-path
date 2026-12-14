@@ -559,3 +559,11 @@ k -n prod top po --sort-by=memory | head -2
 k top po <pod> --containers
 ```
 </details>
+
+### Q348. Compare a node's allocatable resources with what is requested.
+<details><summary>Answer</summary>
+
+```bash
+k describe node w1 | grep -A8 "Allocated resources"
+```
+</details>
