@@ -567,3 +567,11 @@ k top po <pod> --containers
 k describe node w1 | grep -A8 "Allocated resources"
 ```
 </details>
+
+### Q349. Show the CPU and memory requests of all pods.
+<details><summary>Answer</summary>
+
+```bash
+k get po -o custom-columns=NAME:.metadata.name,CPU:.spec.containers[*].resources.requests.cpu,MEM:.spec.containers[*].resources.requests.memory
+```
+</details>
