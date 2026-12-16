@@ -575,3 +575,11 @@ k describe node w1 | grep -A8 "Allocated resources"
 k get po -o custom-columns=NAME:.metadata.name,CPU:.spec.containers[*].resources.requests.cpu,MEM:.spec.containers[*].resources.requests.memory
 ```
 </details>
+
+### Q350. Show pod names and their nodes as custom columns.
+<details><summary>Answer</summary>
+
+```bash
+k get po -o custom-columns=POD:.metadata.name,NODE:.spec.nodeName
+```
+</details>
