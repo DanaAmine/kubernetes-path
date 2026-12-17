@@ -583,3 +583,11 @@ k get po -o custom-columns=NAME:.metadata.name,CPU:.spec.containers[*].resources
 k get po -o custom-columns=POD:.metadata.name,NODE:.spec.nodeName
 ```
 </details>
+
+### Q351. Save all pod names in `dev` to /tmp/pods.txt.
+<details><summary>Answer</summary>
+
+```bash
+k -n dev get po -o name > /tmp/pods.txt
+```
+</details>
