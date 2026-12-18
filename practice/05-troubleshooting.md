@@ -591,3 +591,11 @@ k get po -o custom-columns=POD:.metadata.name,NODE:.spec.nodeName
 k -n dev get po -o name > /tmp/pods.txt
 ```
 </details>
+
+### Q352. Find a pod's container on the node.
+<details><summary>Answer</summary>
+
+```bash
+sudo crictl ps --name <container> && sudo crictl inspect <id>
+```
+</details>
