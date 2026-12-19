@@ -599,3 +599,11 @@ k -n dev get po -o name > /tmp/pods.txt
 sudo crictl ps --name <container> && sudo crictl inspect <id>
 ```
 </details>
+
+### Q353. Read container logs directly from disk.
+<details><summary>Answer</summary>
+
+```bash
+ls /var/log/pods/<ns>_<pod>_<uid>/<container>/
+```
+</details>
