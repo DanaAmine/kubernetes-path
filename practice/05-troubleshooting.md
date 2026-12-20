@@ -607,3 +607,11 @@ sudo crictl ps --name <container> && sudo crictl inspect <id>
 ls /var/log/pods/<ns>_<pod>_<uid>/<container>/
 ```
 </details>
+
+### Q354. Check a pod's resolv.conf and hosts file.
+<details><summary>Answer</summary>
+
+```bash
+k exec <pod> -- cat /etc/resolv.conf /etc/hosts
+```
+</details>
