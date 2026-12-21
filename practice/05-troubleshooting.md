@@ -615,3 +615,11 @@ ls /var/log/pods/<ns>_<pod>_<uid>/<container>/
 k exec <pod> -- cat /etc/resolv.conf /etc/hosts
 ```
 </details>
+
+### Q355. Why is a pod not Ready?
+<details><summary>Answer</summary>
+
+```bash
+k get po <pod> -o jsonpath='{.status.conditions}'
+```
+</details>
