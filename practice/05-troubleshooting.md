@@ -623,3 +623,11 @@ k exec <pod> -- cat /etc/resolv.conf /etc/hosts
 k get po <pod> -o jsonpath='{.status.conditions}'
 ```
 </details>
+
+### Q356. Find readiness probe failures.
+<details><summary>Answer</summary>
+
+```bash
+k describe po <pod> | grep -i readiness
+```
+</details>
