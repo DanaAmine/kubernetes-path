@@ -631,3 +631,11 @@ k get po <pod> -o jsonpath='{.status.conditions}'
 k describe po <pod> | grep -i readiness
 ```
 </details>
+
+### Q357. Check cluster DNS end to end.
+<details><summary>Answer</summary>
+
+```bash
+k run t --image=busybox:1.36 --rm -it --restart=Never -- nslookup kubernetes.default.svc.cluster.local
+```
+</details>
