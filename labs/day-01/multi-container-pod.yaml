@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: app
+  labels:
+    lab: day-01
+spec:
+  volumes:
+    - name: shared
+      emptyDir: {}
+  containers:
+    - name: writer
+      image: busybox:1.36
+      command: ["sh", "-c", "while true; do date >> /data/log.txt; sleep 5; done"]
+      volumeMounts:
+        - name: shared
+          mountPath: /data
+    - name: reader
+      image: busybox:1.36
+      command: ["sh", "-c", "tail -F /data/log.txt"]
+      volumeMounts:
+        - name: shared
+          mountPath: /data
