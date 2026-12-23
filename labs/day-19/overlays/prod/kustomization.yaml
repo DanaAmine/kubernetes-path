@@ -1,0 +1,12 @@
+resources:
+  - ../../base
+namespace: prod
+labels:
+  - pairs:
+      env: prod
+images:
+  - name: nginx
+    newTag: "1.27"
+replicas:
+  - name: shop
+    count: 3
